@@ -89,7 +89,7 @@ export default function ContactPage() {
         title="Let's Talk"
         breadcrumbs={[
           { label: "Home", href: "/" },
-          { label: "Contact Us", href: "/contact" }
+          { label: "Contact Us", href: "/contact/" }
         ]}
       />
 

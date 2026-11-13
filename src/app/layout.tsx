@@ -24,7 +24,10 @@ const plusJakartaSans = Plus_Jakarta_Sans({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://kpnroofingsheds.com"),
+  metadataBase: new URL("https://kpnroofingsheds.com/"),
+  alternates: {
+    canonical: "https://kpnroofingsheds.com/",
+  },
   title: {
     default: "Roofing Shed Construction in India | KPN Roofing Shed",
     template: "%s | KPN Roofing Shed"
@@ -42,7 +45,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Roofing Shed Construction in India | KPN Roofing Shed",
     description: "KPN Roofing Shed builds industrial, agricultural & home sheds pan-India. 13+ yrs, 1000+ projects, award-winning team. Get a free quote today.",
-    url: "https://kpnroofingsheds.com",
+    url: "https://kpnroofingsheds.com/",
     siteName: "KPN Roofing Shed",
     images: [
       {
@@ -83,6 +86,7 @@ export default function RootLayout({ children }) {
         <link rel="icon" href="/images/logo.webp" sizes="any" type="image/webp" />
         <link rel="apple-touch-icon" sizes="180x180" href="/images/logo.webp" />
         <link rel="preload" href="/images/hero-bg.png" as="image" fetchPriority="high" />
+        <link rel="ard" href="/.well-known/ard.json" />
         <Script
           src="https://www.googletagmanager.com/gtag/js?id=G-FHPZGLQSQQ"
           strategy="afterInteractive"

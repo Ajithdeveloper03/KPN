@@ -105,7 +105,7 @@ export default function StatsSection() {
   return (
     <section id="stats" className="relative flex flex-col justify-center overflow-hidden py-4 md:py-6">
       {/* Fixed Background Image with light overlay */}
-      <div className="absolute inset-0 z-0 overflow-hidden">
+      <div className="absolute inset-0 z-0 overflow-hidden" style={{ position: 'absolute' }}>
         <Image
           src="/images/services/cricket-image-1.webp"
           alt="Empty covered cricket practice pitch with artificial turf"
@@ -177,7 +177,7 @@ export default function StatsSection() {
 
                     {/* Inner Image */}
                     <div className="absolute inset-2 rounded-full overflow-hidden shadow-xl bg-white p-1">
-                      <div className="shiny-hover relative w-full h-full rounded-full overflow-hidden">
+                      <div className="shiny-hover relative w-full h-full rounded-full overflow-hidden" style={{ position: 'relative' }}>
                         <Image
                           src={card.img}
                           alt={card.title}

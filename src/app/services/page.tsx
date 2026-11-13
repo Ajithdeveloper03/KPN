@@ -16,27 +16,45 @@ export const metadata: Metadata = {
 const servicesList = [
   {
     title: 'Industrial Sheds',
-    href: '/services/industrial-sheds',
+    href: '/services/industrial-sheds/',
     img: '/images/services/factory8.webp',
     desc: 'Heavy-duty steel structures for factories, garments, and warehouses.',
+    subLinks: [
+      { name: 'Factory Shed', href: '/services/industrial-sheds/factory-shed/' },
+      { name: 'Garment Factory', href: '/services/industrial-sheds/garment-factory-shed/' },
+      { name: 'Warehouse Godown', href: '/services/industrial-sheds/warehouse-godown-shed/' },
+    ]
   },
   {
     title: 'Agriculture & Animal Husbandry Sheds',
-    href: '/services/agriculture-animal-husbandry-sheds',
+    href: '/services/agriculture-animal-husbandry-sheds/',
     img: '/images/services/animal.webp',
     desc: 'Reliable sheds for poultry, cattle, goat farms, and agriculture.',
+    subLinks: [
+      { name: 'Goat Farm Shed', href: '/services/agriculture-animal-husbandry-sheds/goat-farm-shed/' },
+      { name: 'Cow / Dairy Farm Shed', href: '/services/agriculture-animal-husbandry-sheds/cow-dairy-farm-shed/' },
+      { name: 'Poultry Farm Shed', href: '/services/agriculture-animal-husbandry-sheds/poultry-farm-shed/' },
+    ]
   },
   {
     title: 'Home Roofing Sheds',
-    href: '/services/home-roofing-sheds',
+    href: '/services/home-roofing-sheds/',
     img: '/images/terrace-2.webp',
     desc: 'Aesthetic and durable roofing for home car parking and terraces.',
+    subLinks: [
+      { name: 'Terrace Roofing Shed', href: '/services/home-roofing-sheds/terrace-roofing-shed/' },
+      { name: 'Car Parking Shed', href: '/services/home-roofing-sheds/car-parking-shed/' },
+    ]
   },
   {
     title: 'Sports Turf Sheds',
-    href: '/services/sports-turf-sheds',
+    href: '/services/sports-turf-sheds/',
     img: '/images/services/sports-turf-3-section-1-image.webp',
     desc: 'High-clearance sheds for badminton courts and cricket turfs.',
+    subLinks: [
+      { name: 'Badminton Court Shed', href: '/services/sports-turf-sheds/badminton-court-shed/' },
+      { name: 'Cricket Turf Shed', href: '/services/sports-turf-sheds/cricket-turf-shed/' },
+    ]
   }
 ];
 
@@ -79,7 +97,7 @@ export default function ServicesPage() {
         title="Our Services" 
         breadcrumbs={[
           { label: "Home", href: "/" },
-          { label: "Services", href: "/services" }
+          { label: "Services", href: "/services/" }
         ]} 
       />
 
@@ -99,33 +117,45 @@ export default function ServicesPage() {
 
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-2 gap-8">
             {servicesList.map((service, index) => (
-              <Link id="page-Link-183" key={index} 
-                href={service.href}
+              <div key={index} 
                 className="group flex flex-col md:flex-row bg-white rounded-3xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-500 border border-slate-100"
               >
-                <div className="relative w-full md:w-2/5 h-64 md:h-auto overflow-hidden">
+                <Link href={service.href} className="relative w-full md:w-2/5 h-64 md:h-auto overflow-hidden block">
                   <Image 
                     src={service.img} 
                     alt={service.title} 
                     fill 
                     className="object-cover group-hover:scale-105 transition-transform duration-700" 
                   />
-                </div>
+                </Link>
                 <div className="p-8 md:w-3/5 flex flex-col justify-center">
                   <div className="w-12 h-12 bg-blue-50 text-blue-600 rounded-xl flex items-center justify-center mb-6">
                     <Settings strokeWidth={1.5} size={24} />
                   </div>
-                  <h3 className="text-2xl font-bold mb-3 text-slate-900 group-hover:text-blue-600 transition-colors">
-                    {service.title}
+                  <h3 className="text-2xl font-bold mb-3 text-slate-900 hover:text-blue-600 transition-colors">
+                    <Link href={service.href}>{service.title}</Link>
                   </h3>
-                  <p className="text-slate-600 font-medium mb-8 leading-relaxed">
+                  <p className="text-slate-600 font-medium mb-5 leading-relaxed">
                     {service.desc}
                   </p>
-                  <div className="flex items-center text-blue-600 font-bold text-sm uppercase tracking-wide group-hover:translate-x-2 transition-transform mt-auto">
+                  {service.subLinks && (
+                    <div className="flex flex-wrap gap-2 mb-6">
+                      {service.subLinks.map((sub, sIdx) => (
+                        <Link
+                          key={sIdx}
+                          href={sub.href}
+                          className="text-xs font-semibold px-3 py-1.5 rounded-full bg-slate-100 text-slate-700 hover:bg-[#ee0000] hover:text-white transition-colors"
+                        >
+                          {sub.name}
+                        </Link>
+                      ))}
+                    </div>
+                  )}
+                  <Link href={service.href} className="flex items-center text-blue-600 font-bold text-sm uppercase tracking-wide group-hover:translate-x-2 transition-transform mt-auto">
                     Explore More <ArrowRight className="ml-2 w-4 h-4" />
-                  </div>
+                  </Link>
                 </div>
-              </Link>
+              </div>
             ))}
           </div>
         </section>

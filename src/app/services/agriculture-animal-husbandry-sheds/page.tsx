@@ -10,9 +10,24 @@ export const metadata: Metadata = {
   alternates: {
     canonical: "https://kpnroofingsheds.com/services/agriculture-animal-husbandry-sheds/",
   },
-  title: 'Agriculture & Animal Husbandry India | Goat, Dairy, Poultry & Cow Sheds — KPN Roofing Shed',
+  title: 'Agriculture & Animal Husbandry Sheds Construction India',
   description: 'KPN builds animal & agricultural sheds across India — goat, dairy, poultry, cow, and cattle sheds. 13+ yrs experience, 20-day completion. Get a free quote.',
-  keywords: 'Agricultural Sheds India, Modern Farm Sheds India',
+  keywords: 'Agricultural Sheds India, Modern Farm Sheds India, Animal Husbandry Sheds India, Livestock Shed Construction',
+  openGraph: {
+    title: 'Agriculture & Animal Husbandry Sheds Construction India | KPN Roofing Shed',
+    description: 'KPN builds animal & agricultural sheds across India — goat, dairy, poultry, cow, and cattle sheds. 13+ yrs experience, 20-day completion. Get a free quote.',
+    url: 'https://kpnroofingsheds.com/services/agriculture-animal-husbandry-sheds/',
+    siteName: 'KPN Roofing Shed',
+    images: [{ url: '/images/services/animal.webp', width: 1200, height: 630, alt: 'Agriculture and Animal Husbandry Sheds India' }],
+    locale: 'en_IN',
+    type: 'website',
+  },
+  twitter: {
+    card: 'summary_large_image',
+    title: 'Agriculture & Animal Husbandry Sheds Construction India | KPN Roofing Shed',
+    description: 'KPN builds animal & agricultural sheds across India — goat, dairy, poultry, cow, and cattle sheds. 13+ yrs experience, 20-day completion.',
+    images: ['/images/services/animal.webp'],
+  },
 };
 
 export default function AgricultureAnimalHusbandryPage() {
@@ -23,11 +38,41 @@ export default function AgricultureAnimalHusbandryPage() {
         type="application/ld+json"
         dangerouslySetInnerHTML={{
           __html: JSON.stringify({
+            "@context": "https://schema.org",
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Home",
+                "item": "https://kpnroofingsheds.com/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Services",
+                "item": "https://kpnroofingsheds.com/services/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 3,
+                "name": "Agriculture & Animal Husbandry Sheds",
+                "item": "https://kpnroofingsheds.com/services/agriculture-animal-husbandry-sheds/"
+              }
+            ]
+          })
+        }}
+      />
+      
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify({
           "@context": "https://schema.org",
           "@type": "WebPage",
           "@id": "https://kpnroofingsheds.com/services/agriculture-animal-husbandry-sheds/#webpage",
           "url": "https://kpnroofingsheds.com/services/agriculture-animal-husbandry-sheds/",
-          "name": "Agriculture & Animal Husbandry India | Goat, Dairy, Poultry & Cow Sheds — KPN Roofing Shed",
+          "name": "Agriculture & Animal Husbandry Sheds Construction India | KPN Roofing Shed",
           "description": "KPN builds animal & agricultural sheds across India — goat, dairy, poultry, cow, and cattle sheds. 13+ yrs experience, 20-day completion. Get a free quote.",
           "isPartOf": {
                     "@id": "https://kpnroofingsheds.com/#website"
@@ -123,7 +168,7 @@ export default function AgricultureAnimalHusbandryPage() {
         title="Agriculture & Animal Husbandry" 
          bgImage="/images/goat1.webp" breadcrumbs={[
           { label: "Home", href: "/" },
-          { label: "Agriculture & Animal Husbandry", href: "/services/agriculture-animal-husbandry-sheds" }
+          { label: "Agriculture & Animal Husbandry", href: "/services/agriculture-animal-husbandry-sheds/" }
         ]} 
       />
 

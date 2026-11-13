@@ -1,4 +1,4 @@
-gOptions -MultiViews
+Options -MultiViews
 Options +FollowSymLinks
 DirectoryIndex index.html
 

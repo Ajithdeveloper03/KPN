@@ -122,7 +122,7 @@ export default function IndustrialShedPage() {
         title="Industrial Sheds"
         bgImage="/images/factory.webp" breadcrumbs={[
           { label: "Home", href: "/" },
-          { label: "Industrial Sheds", href: "/services/industrial-sheds" }
+          { label: "Industrial Sheds", href: "/services/industrial-sheds/" }
         ]}
       />
 

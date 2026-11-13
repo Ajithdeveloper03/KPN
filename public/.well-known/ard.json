@@ -1,0 +1,32 @@
+{
+  "$schema": "https://agenticresourcediscovery.org/schemas/v0.91/manifest.json",
+  "entries": [
+    {
+      "identifier": "urn:air:kpnroofingsheds.com:services:catalog",
+      "displayName": "KPN Roofing Shed Services & Inquiry",
+      "type": "application/json",
+      "description": "Commercial, industrial, agricultural, animal husbandry, and residential roofing shed construction solutions across India. Specializing in factory sheds, warehouse godowns, goat farm sheds, cow dairy farm sheds, poultry sheds, and sports turf sheds.",
+      "url": "https://kpnroofingsheds.com/ai-catalog.json",
+      "tags": [
+        "roofing",
+        "industrial-shed",
+        "agricultural-shed",
+        "animal-husbandry-shed",
+        "goat-farm-shed",
+        "cow-dairy-farm-shed",
+        "poultry-farm-shed",
+        "warehouse-shed",
+        "construction",
+        "india"
+      ],
+      "representativeQueries": [
+        "Roofing shed construction contractors in India",
+        "Animal husbandry and agriculture shed construction cost",
+        "Goat farm shed and dairy cow farm shed builders",
+        "Industrial warehouse shed contractors in India",
+        "Poultry shed manufacturing and layout design quote"
+      ]
+    }
+  ]
+}
+

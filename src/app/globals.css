@@ -58,6 +58,7 @@
 
 /* Shiny Hover Effect */
 .shiny-hover {
+  position: relative;
   overflow: hidden;
 }
 .shiny-hover::after {

@@ -114,7 +114,7 @@ export default function HomeRoofingShedsPage() {
         title="Home Roofing Sheds" 
          bgImage="/images/terrace.webp" breadcrumbs={[
           { label: "Home", href: "/" },
-          { label: "Home Roofing Sheds", href: "/services/home-roofing-sheds" }
+          { label: "Home Roofing Sheds", href: "/services/home-roofing-sheds/" }
         ]} 
       />
 

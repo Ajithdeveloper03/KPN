@@ -124,7 +124,7 @@ export default function UttarPradeshLocationPage() {
                     <QuoteButton className="flex-1 flex justify-center items-center gap-2 bg-[#ffcc00] text-[#111] px-6 py-4 rounded-full font-bold hover:bg-[#e6b800] transition-colors shadow-sm">
                       <PhoneCall size={18} /> Get Free Quote
                     </QuoteButton>
-                    <Link href="/contact" className="flex-1 flex justify-center items-center gap-2 bg-[#111] text-white px-6 py-4 rounded-full font-bold hover:bg-black transition-colors shadow-sm">
+                    <Link href="/contact/" className="flex-1 flex justify-center items-center gap-2 bg-[#111] text-white px-6 py-4 rounded-full font-bold hover:bg-black transition-colors shadow-sm">
                       <Phone size={18} /> Talk to KPN
                     </Link>
                   </div>

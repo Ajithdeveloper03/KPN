@@ -91,7 +91,7 @@ export default function BangaloreLocationPage() {
                     <QuoteButton className="flex-1 flex justify-center items-center gap-2 bg-[#ffcc00] text-[#111] px-6 py-4 rounded-full font-bold hover:bg-[#e6b800] transition-colors shadow-sm">
                       <PhoneCall size={20} /> Get a Free Quote
                     </QuoteButton>
-                    <Link href="/contact" className="flex-1 flex justify-center items-center gap-2 bg-[#111] text-white px-6 py-4 rounded-full font-bold hover:bg-black transition-colors shadow-sm">
+                    <Link href="/contact/" className="flex-1 flex justify-center items-center gap-2 bg-[#111] text-white px-6 py-4 rounded-full font-bold hover:bg-black transition-colors shadow-sm">
                       <Phone size={20} /> Talk to KPN
                     </Link>
                   </div>
@@ -413,7 +413,7 @@ export default function BangaloreLocationPage() {
               <QuoteButton className="inline-flex items-center justify-center gap-3 bg-[#111] text-white px-10 py-5 rounded-full font-bold text-lg hover:bg-black transition-transform hover:-translate-y-1 shadow-xl">
                 <PhoneCall size={24} /> Get a Quote Today
               </QuoteButton>
-              <Link href="/contact" className="inline-flex items-center justify-center gap-3 bg-white text-[#111] px-10 py-5 rounded-full font-bold text-lg hover:bg-slate-50 transition-transform hover:-translate-y-1 shadow-xl border border-slate-100">
+              <Link href="/contact/" className="inline-flex items-center justify-center gap-3 bg-white text-[#111] px-10 py-5 rounded-full font-bold text-lg hover:bg-slate-50 transition-transform hover:-translate-y-1 shadow-xl border border-slate-100">
                 <Phone size={24} /> Contact KPN Roofing Shed
               </Link>
             </div>

@@ -89,7 +89,7 @@ export default function AboutUsPage() {
         title="About KPN Roofing Shed"
         breadcrumbs={[
           { label: "Home", href: "/" },
-          { label: "About Us", href: "/about-us" }
+          { label: "About Us", href: "/about-us/" }
         ]}
         bgImage="/images/factory.webp"
       />

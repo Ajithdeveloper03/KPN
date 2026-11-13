@@ -29,13 +29,13 @@ export default function Footer() {
           <div>
             <h4 className="text-white font-extrabold text-base uppercase tracking-wider mb-5">Locations</h4>
             <ul className="list-none p-0 m-0 flex flex-col gap-3">
-              <li><Link id="footer-Link-10" href="/shed-construction-company-tamil-nadu/" className="text-slate-300 no-underline font-medium hover:text-[#00a3e0] transition-colors inline-block py-1">Tamil Nadu</Link></li>
-              <li><Link id="footer-Link-11" href="/roofing-shed-contractors-bangalore-karnataka/" className="text-slate-300 no-underline font-medium hover:text-[#00a3e0] transition-colors inline-block py-1">Bangalore</Link></li>
-              <li><Link id="footer-Link-12" href="/shed-builders-hyderabad-telangana/" className="text-slate-300 no-underline font-medium hover:text-[#00a3e0] transition-colors inline-block py-1">Hyderabad / Telangana</Link></li>
-              <li><Link id="footer-Link-13" href="/shed-builders-madhya-pradesh/" className="text-slate-300 no-underline font-medium hover:text-[#00a3e0] transition-colors inline-block py-1">Madhya Pradesh</Link></li>
-              <li><Link id="footer-Link-14" href="/shed-builders-maharashtra/" className="text-slate-300 no-underline font-medium hover:text-[#00a3e0] transition-colors inline-block py-1">Maharashtra</Link></li>
-              <li><Link id="footer-Link-15" href="/shed-contractors-rajasthan/" className="text-slate-300 no-underline font-medium hover:text-[#00a3e0] transition-colors inline-block py-1">Rajasthan</Link></li>
-              <li><Link id="footer-Link-16" href="/shed-construction-services-up/" className="text-slate-300 no-underline font-medium hover:text-[#00a3e0] transition-colors inline-block py-1">Uttar Pradesh</Link></li>
+              <li><Link id="footer-Link-10" href="/shed-construction-company-tamil-nadu/" className="text-slate-300 no-underline font-medium hover:text-[#00a3e0] transition-colors inline-block text-sm">Tamil Nadu</Link></li>
+              <li><Link id="footer-Link-11" href="/roofing-shed-contractors-bangalore-karnataka/" className="text-slate-300 no-underline font-medium hover:text-[#00a3e0] transition-colors inline-block text-sm">Bangalore</Link></li>
+              <li><Link id="footer-Link-12" href="/shed-builders-hyderabad-telangana/" className="text-slate-300 no-underline font-medium hover:text-[#00a3e0] transition-colors inline-block text-sm">Hyderabad / Telangana</Link></li>
+              <li><Link id="footer-Link-13" href="/shed-builders-madhya-pradesh/" className="text-slate-300 no-underline font-medium hover:text-[#00a3e0] transition-colors inline-block text-sm">Madhya Pradesh</Link></li>
+              <li><Link id="footer-Link-14" href="/shed-builders-maharashtra/" className="text-slate-300 no-underline font-medium hover:text-[#00a3e0] transition-colors inline-block text-sm">Maharashtra</Link></li>
+              <li><Link id="footer-Link-15" href="/shed-contractors-rajasthan/" className="text-slate-300 no-underline font-medium hover:text-[#00a3e0] transition-colors inline-block text-sm">Rajasthan</Link></li>
+              <li><Link id="footer-Link-16" href="/shed-construction-services-up/" className="text-slate-300 no-underline font-medium hover:text-[#00a3e0] transition-colors inline-block text-sm">Uttar Pradesh</Link></li>
             </ul>
           </div>
 
@@ -47,6 +47,7 @@ export default function Footer() {
               <li><Link id="footer-Link-19" href="/services/industrial-sheds/warehouse-godown-shed/" className="text-slate-300 no-underline font-medium hover:text-[#00a3e0] transition-colors text-sm">Warehouse Shed</Link></li>
               <li><Link id="footer-Link-20" href="/services/home-roofing-sheds/terrace-roofing-shed/" className="text-slate-300 no-underline font-medium hover:text-[#00a3e0] transition-colors text-sm">Terrace Roofing</Link></li>
               <li><Link id="footer-Link-21" href="/services/home-roofing-sheds/car-parking-shed/" className="text-slate-300 no-underline font-medium hover:text-[#00a3e0] transition-colors text-sm">Car Parking Shed</Link></li>
+              <li><Link id="footer-Link-agri-main" href="/services/agriculture-animal-husbandry-sheds/" className="text-slate-300 no-underline font-medium hover:text-[#00a3e0] transition-colors text-sm">Agriculture & Animal Sheds</Link></li>
               <li><Link id="footer-Link-22" href="/services/agriculture-animal-husbandry-sheds/goat-farm-shed/" className="text-slate-300 no-underline font-medium hover:text-[#00a3e0] transition-colors text-sm">Goat Farm Shed</Link></li>
               <li><Link id="footer-Link-23" href="/services/agriculture-animal-husbandry-sheds/cow-dairy-farm-shed/" className="text-slate-300 no-underline font-medium hover:text-[#00a3e0] transition-colors text-sm">Cow Farm Shed</Link></li>
               <li><Link id="footer-Link-24" href="/services/agriculture-animal-husbandry-sheds/poultry-farm-shed/" className="text-slate-300 no-underline font-medium hover:text-[#00a3e0] transition-colors text-sm">Poultry Farm</Link></li>

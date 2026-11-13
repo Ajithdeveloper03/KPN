@@ -103,7 +103,7 @@ export default function CSRPage() {
         title="Corporate Social Responsibility"
         breadcrumbs={[
           { label: "Home", href: "/" },
-          { label: "CSR", href: "/corporate-social-responsibility" }
+          { label: "CSR", href: "/corporate-social-responsibility/" }
         ]}
         bgImage="/images/csr/image-9.webp"
         bgPosition="object-cover object-top"

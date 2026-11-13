@@ -1,0 +1,116 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Collection",
+  "@id": "https://kpnroofingsheds.com/ai-catalog.json",
+  "name": "KPN Roofing Shed AI Catalog",
+  "description": "Official product, service, and location pages for KPN Roofing Shed presented as structured AI-discoverable content.",
+  "url": "https://kpnroofingsheds.com/",
+  "mainEntityOfPage": "https://kpnroofingsheds.com/",
+  "hasPart": [
+    {
+      "@type": "WebPage",
+      "name": "Home",
+      "url": "https://kpnroofingsheds.com/"
+    },
+    {
+      "@type": "WebPage",
+      "name": "About Us",
+      "url": "https://kpnroofingsheds.com/about-us/"
+    },
+    {
+      "@type": "WebPage",
+      "name": "Contact",
+      "url": "https://kpnroofingsheds.com/contact/"
+    },
+    {
+      "@type": "WebPage",
+      "name": "Gallery",
+      "url": "https://kpnroofingsheds.com/gallery/"
+    },
+    {
+      "@type": "WebPage",
+      "name": "Blog",
+      "url": "https://kpnroofingsheds.com/blog/"
+    },
+    {
+      "@type": "WebPage",
+      "name": "Services",
+      "url": "https://kpnroofingsheds.com/services/"
+    },
+    {
+      "@type": "WebPage",
+      "name": "Agriculture & Animal Husbandry Sheds",
+      "url": "https://kpnroofingsheds.com/services/agriculture-animal-husbandry-sheds/"
+    },
+    {
+      "@type": "WebPage",
+      "name": "Goat Farm Shed",
+      "url": "https://kpnroofingsheds.com/services/agriculture-animal-husbandry-sheds/goat-farm-shed/"
+    },
+    {
+      "@type": "WebPage",
+      "name": "Cow & Dairy Farm Shed",
+      "url": "https://kpnroofingsheds.com/services/agriculture-animal-husbandry-sheds/cow-dairy-farm-shed/"
+    },
+    {
+      "@type": "WebPage",
+      "name": "Poultry Farm Shed",
+      "url": "https://kpnroofingsheds.com/services/agriculture-animal-husbandry-sheds/poultry-farm-shed/"
+    },
+    {
+      "@type": "WebPage",
+      "name": "Industrial Sheds",
+      "url": "https://kpnroofingsheds.com/services/industrial-sheds/"
+    },
+    {
+      "@type": "WebPage",
+      "name": "Home Roofing Sheds",
+      "url": "https://kpnroofingsheds.com/services/home-roofing-sheds/"
+    },
+    {
+      "@type": "WebPage",
+      "name": "Sports Turf Sheds",
+      "url": "https://kpnroofingsheds.com/services/sports-turf-sheds/"
+    },
+    {
+      "@type": "WebPage",
+      "name": "Corporate Social Responsibility",
+      "url": "https://kpnroofingsheds.com/corporate-social-responsibility/"
+    },
+    {
+      "@type": "WebPage",
+      "name": "Tamil Nadu",
+      "url": "https://kpnroofingsheds.com/shed-construction-company-tamil-nadu/"
+    },
+    {
+      "@type": "WebPage",
+      "name": "Bangalore / Karnataka",
+      "url": "https://kpnroofingsheds.com/roofing-shed-contractors-bangalore-karnataka/"
+    },
+    {
+      "@type": "WebPage",
+      "name": "Hyderabad / Telangana",
+      "url": "https://kpnroofingsheds.com/shed-builders-hyderabad-telangana/"
+    },
+    {
+      "@type": "WebPage",
+      "name": "Madhya Pradesh",
+      "url": "https://kpnroofingsheds.com/shed-builders-madhya-pradesh/"
+    },
+    {
+      "@type": "WebPage",
+      "name": "Maharashtra",
+      "url": "https://kpnroofingsheds.com/shed-builders-maharashtra/"
+    },
+    {
+      "@type": "WebPage",
+      "name": "Rajasthan",
+      "url": "https://kpnroofingsheds.com/shed-contractors-rajasthan/"
+    },
+    {
+      "@type": "WebPage",
+      "name": "Uttar Pradesh",
+      "url": "https://kpnroofingsheds.com/shed-construction-services-up/"
+    }
+  ]
+}

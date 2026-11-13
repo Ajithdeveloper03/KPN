@@ -9,9 +9,24 @@ export const metadata: Metadata = {
   alternates: {
     canonical: "https://kpnroofingsheds.com/services/agriculture-animal-husbandry-sheds/cow-dairy-farm-shed/",
   },
-  title: 'Dairy Farm Shed Contractors India | KPN Roofing Sheds',
+  title: 'Dairy Farm Shed Contractors & Cow Shed Construction India',
   description: 'Dairy shed contractors across India — high-ridge roofline for airflow, non-slip flooring & milking parlour-integrated layouts. Custom design in 24–48 hrs.',
   keywords: 'Dairy Farm Shed Contractors India, Cow Shed Solutions India, Cattle Shed Builders India',
+  openGraph: {
+    title: 'Dairy Farm Shed Contractors & Cow Shed Construction India | KPN Roofing Shed',
+    description: 'Dairy shed contractors across India — high-ridge roofline for airflow, non-slip flooring & milking parlour-integrated layouts. Custom design in 24–48 hrs.',
+    url: 'https://kpnroofingsheds.com/services/agriculture-animal-husbandry-sheds/cow-dairy-farm-shed/',
+    siteName: 'KPN Roofing Shed',
+    images: [{ url: '/images/animal4.webp', width: 1200, height: 630, alt: 'Cow and Dairy Farm Shed Construction' }],
+    locale: 'en_IN',
+    type: 'website',
+  },
+  twitter: {
+    card: 'summary_large_image',
+    title: 'Dairy Farm Shed Contractors & Cow Shed Construction India | KPN Roofing Shed',
+    description: 'Dairy shed contractors across India — high-ridge roofline for airflow, non-slip flooring & milking parlour-integrated layouts.',
+    images: ['/images/animal4.webp'],
+  },
 };
 
 export default function CowDairyFarmShedPage() {

@@ -103,7 +103,7 @@ export default function GalleryPage() {
         title="Our Inspirations"
         breadcrumbs={[
           { label: "Home", href: "/" },
-          { label: "Gallery", href: "/gallery" }
+          { label: "Gallery", href: "/gallery/" }
         ]}
         bgImage="/images/services/factory8.webp"
       />

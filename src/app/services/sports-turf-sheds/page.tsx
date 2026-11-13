@@ -114,7 +114,7 @@ export default function SportsTurfShedsPage() {
         title="Sports Turf Sheds" 
          bgImage="/images/services/sports-turf-main-banner.webp" breadcrumbs={[
           { label: "Home", href: "/" },
-          { label: "Sports Turf Sheds", href: "/services/sports-turf-sheds" }
+          { label: "Sports Turf Sheds", href: "/services/sports-turf-sheds/" }
         ]} 
       />
 

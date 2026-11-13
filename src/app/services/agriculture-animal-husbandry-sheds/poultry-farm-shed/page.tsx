@@ -9,9 +9,24 @@ export const metadata: Metadata = {
   alternates: {
     canonical: "https://kpnroofingsheds.com/services/agriculture-animal-husbandry-sheds/poultry-farm-shed/",
   },
-  title: 'Poultry Shed Manufacturers India | KPN Roofing Sheds',
+  title: 'Poultry Farm Shed Manufacturers & Construction India',
   description: 'Poultry shed manufacturers across India — East-West orientation, curtain-drop walls & deep litter/cage layout planning. Design quote in 24–48 hrs.',
-  keywords: 'Poultry Shed Manufacturers India, Farm Infrastructure Solutions India',
+  keywords: 'Poultry Shed Manufacturers India, Farm Infrastructure Solutions India, Broiler Layer Shed Builders',
+  openGraph: {
+    title: 'Poultry Farm Shed Manufacturers & Construction India | KPN Roofing Shed',
+    description: 'Poultry shed manufacturers across India — East-West orientation, curtain-drop walls & deep litter/cage layout planning. Design quote in 24–48 hrs.',
+    url: 'https://kpnroofingsheds.com/services/agriculture-animal-husbandry-sheds/poultry-farm-shed/',
+    siteName: 'KPN Roofing Shed',
+    images: [{ url: '/images/services/poultry3.webp', width: 1200, height: 630, alt: 'Poultry Farm Shed Construction India' }],
+    locale: 'en_IN',
+    type: 'website',
+  },
+  twitter: {
+    card: 'summary_large_image',
+    title: 'Poultry Farm Shed Manufacturers & Construction India | KPN Roofing Shed',
+    description: 'Poultry shed manufacturers across India — East-West orientation, curtain-drop walls & deep litter/cage layout planning.',
+    images: ['/images/services/poultry3.webp'],
+  },
 };
 
 export default function PoultryFarmShedPage() {

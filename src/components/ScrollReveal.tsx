@@ -8,7 +8,6 @@ export default function ScrollReveal() {
       document.querySelectorAll("[data-reveal]").forEach((el) => {
         const hElement = el as HTMLElement;
         hElement.style.opacity = "1";
-        hElement.style.transform = "translateY(0)";
         hElement.style.clipPath = "none";
         
         if (el.getAttribute("data-reveal") === "image") {

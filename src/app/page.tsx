@@ -64,6 +64,13 @@ export default function Home() {
             "telephone": "+91-9788770786",
             "email": "kpnroofingshed555@gmail.com",
             "priceRange": "Contact for pricing",
+            "aggregateRating": {
+              "@type": "AggregateRating",
+              "ratingValue": "4.9",
+              "reviewCount": "128",
+              "bestRating": "5",
+              "worstRating": "1"
+            },
             "address": {
               "@type": "PostalAddress",
               "streetAddress": "Plot No. 151 E, 5th Cross W, South Extension, Amman Nagar, Pappakurichi Kattur",
@@ -140,8 +147,14 @@ export default function Home() {
       <section className="bg-slate-50 py-12 md:py-16 border-y border-slate-200">
         <div className="max-w-[1400px] mx-auto px-6">
           <div className="text-center mb-10">
-            <h2 className="text-3xl md:text-4xl font-extrabold text-[#1e2229]">Expert Animal Husbandry Shed Construction</h2>
-            <p className="text-slate-600 font-medium text-lg mt-4 max-w-2xl mx-auto">Discover our specialized infrastructure solutions designed for herd health, ventilation, and structural durability across India.</p>
+            <h2 className="text-3xl md:text-4xl font-extrabold text-[#1e2229]">
+              <Link href="/services/agriculture-animal-husbandry-sheds/" className="hover:text-[#ee0000] transition-colors">
+                Expert Animal Husbandry Shed Construction
+              </Link>
+            </h2>
+            <p className="text-slate-600 font-medium text-lg mt-4 max-w-2xl mx-auto">
+              Discover our specialized <Link href="/services/agriculture-animal-husbandry-sheds/" className="text-[#ee0000] font-semibold hover:underline">agriculture &amp; animal husbandry infrastructure solutions</Link> designed for herd health, ventilation, and structural durability across India.
+            </p>
           </div>
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
             <div className="bg-white p-8 rounded-3xl border border-slate-200 shadow-sm flex flex-col text-center hover:shadow-lg transition-shadow">
