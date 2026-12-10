@@ -13,16 +13,16 @@ export const metadata: Metadata = {
   },
 };
 export default function BlogArchivePage() {
-  // Hardcoded static blog post as requested
   const staticBlog = {
-    slug: "ultimate-guide-to-roofing-sheds",
-    title: "The Ultimate Guide to Roofing Shed Construction",
-    image: "/images/factory.webp",
+    slug: "goat-farm-shed-design",
+    title: "Goat Farm Shed Design: Types, Cost & Construction Guide",
+    image: "/images/blog/goat-farm-shed-design-guide.jpg",
+    imageAlt: "Goat farm shed design featuring an elevated steel structure, green and white metal roofing, open ventilation and goats inside the shed by KPN Roofing Sheds.",
     category: "Guides",
-    created_at: new Date().toISOString(),
-    read_time: "8 min read",
-    content: "Learn everything you need to know about choosing the right roofing shed, materials, layout planning, and maintenance in this comprehensive guide.",
-    author: "KPN Experts"
+    created_at: "2026-12-10T00:00:00.000Z",
+    read_time: "6 min read",
+    content: "Compare goat farm shed designs, space needs, roofing, flooring and cost per sq.ft. Plan a durable goat shed with KPN Roofing Sheds.",
+    author: "KPN Roofing Sheds"
   };
 
   const posts = [staticBlog];
@@ -81,7 +81,7 @@ export default function BlogArchivePage() {
                 <Link id="page-Link-109" href={`/blog/${post.slug}/`} className="relative w-full h-[240px] block overflow-hidden">
                   <Image 
                     src={post.image || "/images/terrace.webp"} 
-                    alt={post.title} 
+                    alt={post.imageAlt || post.title} 
                     fill sizes="100vw" 
                     className="object-cover group-hover:scale-105 transition-transform duration-700"
                   />

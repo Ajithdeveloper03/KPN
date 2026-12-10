@@ -9,7 +9,7 @@ import BlogFAQ from "@/components/BlogFAQ";
 
 export async function generateStaticParams() {
   return [
-    { slug: "ultimate-guide-to-roofing-sheds" }
+    { slug: "goat-farm-shed-design" }
   ];
 }
 
@@ -19,12 +19,44 @@ export async function generateMetadata({
   params: Promise<{ slug: string }>;
 }): Promise<Metadata> {
   const { slug } = await params;
-  
+
+  if (slug === "goat-farm-shed-design") {
+    return {
+      title: "Goat Farm Shed Design: Types, Cost & Construction Guide",
+      description:
+        "Compare goat farm shed designs, space needs, roofing, flooring and cost per sq.ft. Plan a durable goat shed with KPN Roofing Sheds.",
+      keywords: [
+        "goat farm shed design",
+        "goat shed construction",
+        "goat farm shed in India",
+        "goat farm roofing",
+        "goat shed manufacturers",
+        "goat farm infrastructure",
+      ],
+      alternates: {
+        canonical: "https://kpnroofingsheds.com/blog/goat-farm-shed-design/",
+      },
+      openGraph: {
+        title: "Goat Farm Shed Design: Types, Cost & Construction Guide",
+        description:
+          "Compare goat farm shed designs, space needs, roofing, flooring and cost per sq.ft. Plan a durable goat shed with KPN Roofing Sheds.",
+        url: "https://kpnroofingsheds.com/blog/goat-farm-shed-design/",
+        type: "article",
+        images: [
+          {
+            url: "https://kpnroofingsheds.com/images/blog/goat-farm-shed-design-guide.jpg",
+            alt: "Goat farm shed design featuring an elevated steel structure, green and white metal roofing, open ventilation and goats inside the shed by KPN Roofing Sheds.",
+          },
+        ],
+      },
+    };
+  }
+
   const title = slug
     .split("-")
     .map((w) => w.charAt(0).toUpperCase() + w.slice(1))
     .join(" ");
-    
+
   return {
     title: `${title} | KPN Roofing Shed`,
     description: "Read expert insights on roofing shed construction, industrial sheds, and agricultural sheds from KPN Roofing Shed.",
@@ -43,46 +75,131 @@ export default async function BlogDetailsPage({
 
   let post = null;
 
-  if (slug === "ultimate-guide-to-roofing-sheds") {
+  if (slug === "goat-farm-shed-design") {
     post = {
-      title: "The Ultimate Guide to Roofing Shed Construction",
+      title: "Goat Farm Shed Design: Types, Cost & Construction Guide",
       content: `
-        <h2 id="introduction" class="text-2xl md:text-3xl font-extrabold text-[#111] mt-12 mb-6 flex items-center gap-3"><span class="flex items-center justify-center w-10 h-10 rounded-xl bg-[#ee0000]/10 text-[#ee0000] text-lg shrink-0">1</span>Introduction to Roofing Sheds</h2>
-        <p class="text-[17px] leading-[1.8] text-slate-600 mb-6 font-medium">Choosing the right roofing shed is critical for the long-term success of your industrial, agricultural, or residential project. A well-built shed provides protection, durability, and functional value.</p>
-        <img src="/images/services/factory3.webp" alt="Interior of a warehouse shed with a truck parked for loading" class="w-full max-w-[800px] h-auto object-cover rounded-[2rem] shadow-[0_20px_50px_rgba(0,0,0,0.08)] my-10" />
-        
-        <h2 id="materials" class="text-2xl md:text-3xl font-extrabold text-[#111] mt-12 mb-6 flex items-center gap-3"><span class="flex items-center justify-center w-10 h-10 rounded-xl bg-[#ee0000]/10 text-[#ee0000] text-lg shrink-0">2</span>Choosing the Right Materials</h2>
-        <p class="text-[17px] leading-[1.8] text-slate-600 mb-6 font-medium">Steel is the undisputed king of modern shed construction. Using high-quality materials like Apollo steel ensures structural integrity against heavy winds and storms.</p>
-        
-        <h3 id="roofing-sheets" class="text-xl md:text-2xl font-bold text-[#111] mt-8 mb-4">Types of Roofing Sheets</h3>
-        <p class="text-[17px] leading-[1.8] text-slate-600 mb-6 font-medium">From color-coated galvalume sheets to polycarbonate sheets for natural light, the roof cladding determines heat resistance and lifespan.</p>
-        <img src="/images/animal2.webp" alt="Elevated cattle shed with a green-and-red slatted floor loading ramp" class="w-full max-w-[800px] h-auto object-cover rounded-[2rem] shadow-[0_20px_50px_rgba(0,0,0,0.08)] my-10" />
-        
-        <h2 id="ventilation" class="text-2xl md:text-3xl font-extrabold text-[#111] mt-12 mb-6 flex items-center gap-3"><span class="flex items-center justify-center w-10 h-10 rounded-xl bg-[#ee0000]/10 text-[#ee0000] text-lg shrink-0">3</span>The Importance of Ventilation</h2>
-        <p class="text-[17px] leading-[1.8] text-slate-600 mb-6 font-medium">Proper airflow prevents moisture buildup and heat accumulation, which is especially important for livestock sheds and industrial manufacturing units.</p>
-        
+        <h2 id="introduction" class="text-2xl md:text-3xl font-extrabold text-[#111] mt-12 mb-6 flex items-center gap-3"><span class="flex items-center justify-center w-10 h-10 rounded-xl bg-[#ee0000]/10 text-[#ee0000] text-lg shrink-0">1</span>Introduction</h2>
+        <p class="text-[17px] leading-[1.8] text-slate-600 mb-6 font-medium">A good goat farm shed design keeps your goats dry, comfortable and easy to manage. Goat farming is a growing business in India, and the shed is one of the first investments a farmer makes. This guide covers shed types, space, roofing, flooring and cost, so you can plan before you build.</p>
+
+        <h2 id="why-proper-goat-farm-shed-important" class="text-2xl md:text-3xl font-extrabold text-[#111] mt-12 mb-6 flex items-center gap-3"><span class="flex items-center justify-center w-10 h-10 rounded-xl bg-[#ee0000]/10 text-[#ee0000] text-lg shrink-0">2</span>Why Is a Proper Goat Farm Shed Important?</h2>
         <ul class="space-y-4 mb-8 bg-[#f8f9fc] p-8 rounded-2xl border border-slate-100">
-          <li class="flex items-start gap-3"><span class="text-[#ee0000] mt-1 font-bold">✓</span><span class="text-[17px] leading-[1.7] text-slate-700 font-medium"><strong>Turbo ventilators:</strong> Provide continuous exhaust and remove hot air trapped at the ceiling.</span></li>
-          <li class="flex items-start gap-3"><span class="text-[#ee0000] mt-1 font-bold">✓</span><span class="text-[17px] leading-[1.7] text-slate-700 font-medium"><strong>Ridge vents:</strong> Utilize natural thermal lift to ensure consistent airflow along the entire roofline.</span></li>
-          <li class="flex items-start gap-3"><span class="text-[#ee0000] mt-1 font-bold">✓</span><span class="text-[17px] leading-[1.7] text-slate-700 font-medium"><strong>Side mesh:</strong> Essential for cross ventilation, particularly in agricultural environments like poultry and goat farms.</span></li>
+          <li class="flex items-start gap-3"><span class="text-[#ee0000] mt-1 font-bold">✓</span><span class="text-[17px] leading-[1.7] text-slate-700 font-medium"><strong>Weather protection:</strong> Shields goats from heavy rain and direct sun.</span></li>
+          <li class="flex items-start gap-3"><span class="text-[#ee0000] mt-1 font-bold">✓</span><span class="text-[17px] leading-[1.7] text-slate-700 font-medium"><strong>Ventilation:</strong> Fresh air helps remove heat, moisture and odour.</span></li>
+          <li class="flex items-start gap-3"><span class="text-[#ee0000] mt-1 font-bold">✓</span><span class="text-[17px] leading-[1.7] text-slate-700 font-medium"><strong>Hygiene:</strong> Good flooring and drainage make daily cleaning easier.</span></li>
+          <li class="flex items-start gap-3"><span class="text-[#ee0000] mt-1 font-bold">✓</span><span class="text-[17px] leading-[1.7] text-slate-700 font-medium"><strong>Management:</strong> Separate areas help you feed and monitor different groups.</span></li>
         </ul>
-        <img src="/images/goat2.webp" alt="Elevated goat shed under construction next to high-rise apartments" class="w-full max-w-[800px] h-auto object-cover rounded-[2rem] shadow-[0_20px_50px_rgba(0,0,0,0.08)] my-10" />
 
-        <h2 id="faqs" class="text-2xl md:text-3xl font-extrabold text-[#111] mt-12 mb-6 flex items-center gap-3"><span class="flex items-center justify-center w-10 h-10 rounded-xl bg-[#ee0000]/10 text-[#ee0000] text-lg shrink-0">4</span>Frequently Asked Questions</h2>
+        <h2 id="types-of-goat-farm-shed-designs" class="text-2xl md:text-3xl font-extrabold text-[#111] mt-12 mb-6 flex items-center gap-3"><span class="flex items-center justify-center w-10 h-10 rounded-xl bg-[#ee0000]/10 text-[#ee0000] text-lg shrink-0">3</span>Types of Goat Farm Shed Designs</h2>
+        <img src="/images/blog/types-of-goat-farm-shed-designs.jpg" alt="Different types of goat farm shed designs including elevated goat shed, open shelter shed, closed shed, single-slope shed, double-slope gable shed, and portable mobile shed by KPN Roofing Sheds." class="w-full max-w-[850px] h-auto object-cover rounded-[2rem] shadow-[0_20px_50px_rgba(0,0,0,0.08)] my-8" />
+        <div class="overflow-x-auto my-8 rounded-2xl border border-slate-200 shadow-sm">
+          <table class="w-full text-left border-collapse bg-white text-[15px]">
+            <thead>
+              <tr class="bg-[#062088] text-white">
+                <th class="py-4 px-5 font-bold">Shed Type</th>
+                <th class="py-4 px-5 font-bold">Best For</th>
+                <th class="py-4 px-5 font-bold">Advantage</th>
+                <th class="py-4 px-5 font-bold">Keep in Mind</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-slate-100 text-slate-700 font-medium">
+              <tr class="hover:bg-slate-50"><td class="py-3.5 px-5 font-bold text-[#111]">Elevated</td><td class="py-3.5 px-5">Rainy or damp areas</td><td class="py-3.5 px-5">Waste and water drain below</td><td class="py-3.5 px-5">Higher initial cost</td></tr>
+              <tr class="hover:bg-slate-50"><td class="py-3.5 px-5 font-bold text-[#111]">Open shelter</td><td class="py-3.5 px-5">Hot, dry areas</td><td class="py-3.5 px-5">Natural airflow</td><td class="py-3.5 px-5">Needs rain and wind protection</td></tr>
+              <tr class="hover:bg-slate-50"><td class="py-3.5 px-5 font-bold text-[#111]">Closed</td><td class="py-3.5 px-5">Windy or colder areas</td><td class="py-3.5 px-5">Better cover</td><td class="py-3.5 px-5">Ventilation must be planned</td></tr>
+              <tr class="hover:bg-slate-50"><td class="py-3.5 px-5 font-bold text-[#111]">Single-slope</td><td class="py-3.5 px-5">Small farms</td><td class="py-3.5 px-5">Simple roof</td><td class="py-3.5 px-5">Needs enough roof height</td></tr>
+              <tr class="hover:bg-slate-50"><td class="py-3.5 px-5 font-bold text-[#111]">Double-slope (gable)</td><td class="py-3.5 px-5">Medium and large farms</td><td class="py-3.5 px-5">Good drainage and airflow</td><td class="py-3.5 px-5">More roofing work</td></tr>
+              <tr class="hover:bg-slate-50"><td class="py-3.5 px-5 font-bold text-[#111]">Portable</td><td class="py-3.5 px-5">Flexible land use</td><td class="py-3.5 px-5">Can be moved</td><td class="py-3.5 px-5">Suits small herds</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h2 id="how-much-space-does-each-goat-need" class="text-2xl md:text-3xl font-extrabold text-[#111] mt-12 mb-6 flex items-center gap-3"><span class="flex items-center justify-center w-10 h-10 rounded-xl bg-[#ee0000]/10 text-[#ee0000] text-lg shrink-0">4</span>How Much Space Does Each Goat Need?</h2>
+        <div class="overflow-x-auto my-6 rounded-2xl border border-slate-200 shadow-sm max-w-[520px]">
+          <table class="w-full text-left border-collapse bg-white text-[15px]">
+            <thead>
+              <tr class="bg-[#062088] text-white">
+                <th class="py-4 px-5 font-bold">Goat Group</th>
+                <th class="py-4 px-5 font-bold">Covered Space (approx.)</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-slate-100 text-slate-700 font-medium">
+              <tr class="hover:bg-slate-50"><td class="py-3.5 px-5 font-bold text-[#111]">Kid</td><td class="py-3.5 px-5">4 sq.ft</td></tr>
+              <tr class="hover:bg-slate-50"><td class="py-3.5 px-5 font-bold text-[#111]">Adult goat</td><td class="py-3.5 px-5">10 sq.ft</td></tr>
+              <tr class="hover:bg-slate-50"><td class="py-3.5 px-5 font-bold text-[#111]">Buck</td><td class="py-3.5 px-5">20 sq.ft</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="text-[17px] leading-[1.8] text-slate-600 mb-6 font-medium">These are general guidelines. Space varies with breed, age and rearing method, so check with a local veterinarian. Leave extra room for feeding, walking and future growth.</p>
+
+        <h2 id="things-to-consider-before-goat-shed-construction" class="text-2xl md:text-3xl font-extrabold text-[#111] mt-12 mb-6 flex items-center gap-3"><span class="flex items-center justify-center w-10 h-10 rounded-xl bg-[#ee0000]/10 text-[#ee0000] text-lg shrink-0">5</span>Things to Consider Before Goat Shed Construction</h2>
+        <img src="/images/blog/things-to-consider-goat-shed-construction.jpg" alt="KPN Roofing Shed goat farm construction guide featuring a modern elevated green and white goat shed with proper ventilation, spacious housing, a durable roofing structure, and goats in a tropical farm setting." class="w-full max-w-[850px] h-auto object-cover rounded-[2rem] shadow-[0_20px_50px_rgba(0,0,0,0.08)] my-8" />
+        <ol class="space-y-4 mb-8 bg-[#f8f9fc] p-8 rounded-2xl border border-slate-100 list-none">
+          <li class="flex items-start gap-3"><span class="flex items-center justify-center w-7 h-7 rounded-full bg-[#062088] text-white text-sm font-bold shrink-0 mt-0.5">1</span><span class="text-[17px] leading-[1.7] text-slate-700 font-medium"><strong>Location:</strong> Choose raised, well-drained land with easy access.</span></li>
+          <li class="flex items-start gap-3"><span class="flex items-center justify-center w-7 h-7 rounded-full bg-[#062088] text-white text-sm font-bold shrink-0 mt-0.5">2</span><span class="text-[17px] leading-[1.7] text-slate-700 font-medium"><strong>Direction and ventilation:</strong> An east-west length is generally preferred to reduce direct heat.</span></li>
+          <li class="flex items-start gap-3"><span class="flex items-center justify-center w-7 h-7 rounded-full bg-[#062088] text-white text-sm font-bold shrink-0 mt-0.5">3</span><span class="text-[17px] leading-[1.7] text-slate-700 font-medium"><strong>Goat farm roofing:</strong> Pick durable sheets that suit your local climate, with enough height for airflow.</span></li>
+          <li class="flex items-start gap-3"><span class="flex items-center justify-center w-7 h-7 rounded-full bg-[#062088] text-white text-sm font-bold shrink-0 mt-0.5">4</span><span class="text-[17px] leading-[1.7] text-slate-700 font-medium"><strong>Flooring and drainage:</strong> Avoid water stagnation inside and around the shed.</span></li>
+          <li class="flex items-start gap-3"><span class="flex items-center justify-center w-7 h-7 rounded-full bg-[#062088] text-white text-sm font-bold shrink-0 mt-0.5">5</span><span class="text-[17px] leading-[1.7] text-slate-700 font-medium"><strong>Layout:</strong> Plan separate pens for kids, pregnant does, bucks and sick goats.</span></li>
+        </ol>
+
+        <h2 id="slatted-flooring-for-better-drainage" class="text-2xl md:text-3xl font-extrabold text-[#111] mt-12 mb-6 flex items-center gap-3"><span class="flex items-center justify-center w-10 h-10 rounded-xl bg-[#ee0000]/10 text-[#ee0000] text-lg shrink-0">6</span>Slatted Flooring for Better Drainage</h2>
+        <p class="text-[17px] leading-[1.8] text-slate-600 mb-6 font-medium">Slatted floors have small gaps that let urine and droppings fall through, so the standing area stays drier and cleaner. Check that the gaps suit your goats' hoof size, especially for kids, and clean the space below regularly. KPN makes its own slatted floor mat in Coimbatore from virgin raw material.</p>
+
+        <h2 id="goat-farm-shed-cost-per-sqft" class="text-2xl md:text-3xl font-extrabold text-[#111] mt-12 mb-6 flex items-center gap-3"><span class="flex items-center justify-center w-10 h-10 rounded-xl bg-[#ee0000]/10 text-[#ee0000] text-lg shrink-0">7</span>Goat Farm Shed Cost per Sq.ft</h2>
+        <div class="overflow-x-auto my-6 rounded-2xl border border-slate-200 shadow-sm max-w-[460px]">
+          <table class="w-full text-left border-collapse bg-white text-[15px]">
+            <thead>
+              <tr class="bg-[#062088] text-white">
+                <th class="py-4 px-5 font-bold">Model</th>
+                <th class="py-4 px-5 font-bold">Price per sq.ft</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-slate-100 text-slate-700 font-medium">
+              <tr class="hover:bg-slate-50"><td class="py-3.5 px-5 font-bold text-[#111]">Basic</td><td class="py-3.5 px-5 font-bold text-[#062088]">₹599</td></tr>
+              <tr class="hover:bg-slate-50"><td class="py-3.5 px-5 font-bold text-[#111]">MS</td><td class="py-3.5 px-5 font-bold text-[#062088]">₹699</td></tr>
+              <tr class="hover:bg-slate-50"><td class="py-3.5 px-5 font-bold text-[#111]">Premium</td><td class="py-3.5 px-5 font-bold text-[#062088]">₹799</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="text-[17px] leading-[1.8] text-slate-600 mb-6 font-medium">The minimum project size is 1,440 sq.ft in Tamil Nadu and 2,400 sq.ft in other states. Contact us for a quotation based on your site and requirements.</p>
+
+        <h2 id="about-kpn-roofing-sheds" class="text-2xl md:text-3xl font-extrabold text-[#111] mt-12 mb-6 flex items-center gap-3"><span class="flex items-center justify-center w-10 h-10 rounded-xl bg-[#ee0000]/10 text-[#ee0000] text-lg shrink-0">8</span>About KPN Roofing Sheds</h2>
+        <p class="text-[17px] leading-[1.8] text-slate-600 mb-4 font-medium">Among goat shed manufacturers, KPN Roofing Sheds builds sheds customised to your land and herd size.</p>
+        <p class="text-[17px] leading-[1.8] text-slate-600 mb-4 font-medium">The company has 13+ years of experience and 1,000+ projects. Sheds carry a 10-year warranty, and the slatted flooring has a 3-year replacement warranty and 10-year guarantee.</p>
+        <p class="text-[17px] leading-[1.8] text-slate-600 mb-6 font-medium">Explore our <a href="/services/agriculture-animal-husbandry-sheds/goat-farm-shed/" class="text-[#062088] font-bold underline hover:text-[#ee0000] transition-colors">goat farm shed builders page</a> and <a href="/services/agriculture-animal-husbandry-sheds/" class="text-[#062088] font-bold underline hover:text-[#ee0000] transition-colors">agriculture shed solutions</a>.</p>
+
+        <h2 id="conclusion" class="text-2xl md:text-3xl font-extrabold text-[#111] mt-12 mb-6 flex items-center gap-3"><span class="flex items-center justify-center w-10 h-10 rounded-xl bg-[#ee0000]/10 text-[#ee0000] text-lg shrink-0">9</span>Conclusion</h2>
+        <p class="text-[17px] leading-[1.8] text-slate-600 mb-6 font-medium">The right shed depends on your climate, herd size and budget. Plan ventilation, flooring and space first, and your goat farm infrastructure will be easier to manage for years. Planning a goat farm shed in India? <a href="/contact/" class="text-[#062088] font-bold underline hover:text-[#ee0000] transition-colors">Contact KPN Roofing Sheds</a> or call <a href="tel:+919788770786" class="text-[#062088] font-bold underline hover:text-[#ee0000] transition-colors">+91 97887 70786</a>.</p>
+
+        <h2 id="faqs" class="text-2xl md:text-3xl font-extrabold text-[#111] mt-12 mb-6 flex items-center gap-3"><span class="flex items-center justify-center w-10 h-10 rounded-xl bg-[#ee0000]/10 text-[#ee0000] text-lg shrink-0">10</span>Frequently Asked Questions</h2>
         <div id="faq-mount-point"></div>
-
-        <h2 id="conclusion" class="text-2xl md:text-3xl font-extrabold text-[#111] mt-12 mb-6 flex items-center gap-3"><span class="flex items-center justify-center w-10 h-10 rounded-xl bg-[#ee0000]/10 text-[#ee0000] text-lg shrink-0">5</span>Conclusion</h2>
-        <p class="text-[17px] leading-[1.8] text-slate-600 mb-6 font-medium">Planning your shed with experts like KPN Roofing Shed ensures you get maximum value, durability, and performance from your investment. The right layout, materials, and ventilation design will save you massive maintenance costs over the next decade.</p>
       `,
       faqs: [
-        { question: "How long does it take to construct a standard industrial shed?", answer: "Depending on the size, a standard 2000 sq.ft industrial shed typically takes between 3 to 4 weeks from design approval to final installation." },
-        { question: "Which roofing sheet is best for heat resistance?", answer: "PUF insulated sheets or color-coated galvalume sheets combined with bubble wrap insulation provide excellent heat reduction." },
-        { question: "Do you provide a warranty on the construction?", answer: "Yes, KPN Roofing Shed provides a 10-year guarantee on structural integrity and a 3-year replacement warranty on specific flooring installations." }
+        {
+          question: "What is the best goat farm shed design?",
+          answer: "It depends on climate and budget. An elevated shed with a gable roof is a popular choice in rainy or humid areas.",
+        },
+        {
+          question: "How much does a goat farm shed cost per sq.ft?",
+          answer: "At KPN, it is ₹599 (basic), ₹699 (MS) and ₹799 (premium) per sq.ft.",
+        },
+        {
+          question: "How much space does one goat need?",
+          answer: "As a general guide, an adult goat needs about 10 sq.ft of covered space, a kid 4 sq.ft and a buck 20 sq.ft.",
+        },
+        {
+          question: "Which roofing is suitable for a goat shed?",
+          answer: "Metal roofing sheets are commonly used because they are durable. Plan insulation or extra roof height in hot regions.",
+        },
+        {
+          question: "Can a goat farm shed be customised?",
+          answer: "Yes. Size, layout, roofing and flooring can be planned around your land and herd.",
+        },
       ],
-      image: "/images/factory.webp",
-      author: "KPN Experts",
-      created_at: new Date().toISOString(),
-      read_time: "8 min read",
+      image: "/images/blog/goat-farm-shed-design-guide.jpg",
+      imageAlt: "Goat farm shed design featuring an elevated steel structure, green and white metal roofing, open ventilation and goats inside the shed by KPN Roofing Sheds.",
+      author: "KPN Roofing Sheds",
+      created_at: "2026-12-10T00:00:00.000Z",
+      read_time: "6 min read",
       category: "Guides",
     };
   } else {
@@ -91,6 +208,7 @@ export default async function BlogDetailsPage({
       title: "Post Not Found",
       content: '<p class="text-xl leading-relaxed text-slate-600 mb-8 font-medium">This blog post could not be found.</p>',
       image: "/images/terrace.webp",
+      imageAlt: "Post Not Found",
       author: "KPN Engineering Team",
       created_at: new Date().toISOString(),
       read_time: "1 min read",
@@ -167,12 +285,12 @@ export default async function BlogDetailsPage({
               </div>
 
               {/* Right: Featured Image */}
-              <div className="relative w-full aspect-[4/3] lg:aspect-[4/3.5] rounded-[2rem] overflow-hidden shadow-[0_20px_50px_rgba(0,0,0,0.5)] group">
+              <div className="relative w-full aspect-[16/9] rounded-[2rem] overflow-hidden shadow-[0_20px_50px_rgba(0,0,0,0.5)] bg-slate-800/40 group">
                 <Image
                   src={post.image || "/images/placeholder.webp"}
-                  alt={post.title}
-                  fill sizes="100vw"
-                  className="object-cover group-hover:scale-105 transition-transform duration-700"
+                  alt={post.imageAlt || post.title}
+                  fill sizes="(max-width: 1024px) 100vw, 50vw"
+                  className="object-contain group-hover:scale-105 transition-transform duration-700"
                   priority
                 />
               </div>
