@@ -7,6 +7,11 @@ DirectoryIndex index.html
   RewriteBase /
   RewriteCond %{HTTP_HOST} ^www\.kpnroofingsheds\.com [NC]
   RewriteRule ^(.*)$ https://kpnroofingsheds.com/$1 [R=301,L]
+
+  # 0. Return genuine HTTP 404 for Next.js internal /_not-found, /404, or /sq.ft if requested directly
+  RewriteCond %{ENV:REDIRECT_STATUS} ^$
+  RewriteRule ^(_not-found(\.html)?|404(\.html)?|sq\.ft)/?$ - [R=404,L]
+
   # 1. If it's a real file (like JS, CSS, images), serve it directly
   RewriteCond %{REQUEST_FILENAME} -f
   RewriteRule ^ - [L]
@@ -33,10 +38,10 @@ DirectoryIndex index.html
   RewriteCond %{REQUEST_FILENAME}.html -f
   RewriteRule ^(.*)$ /$1.html [L]
 
-  # 6. If nothing matched, serve the standard Next.js 404 page
+  # 6. If nothing matched, return real HTTP 404 (ErrorDocument 404 renders /404.html)
   RewriteCond %{REQUEST_FILENAME} !-f
   RewriteCond %{REQUEST_FILENAME} !-d
-  RewriteRule ^ /404.html [L]
+  RewriteRule ^ - [R=404,L]
 </IfModule>
 
 <IfModule mod_mime.c>
@@ -51,6 +56,10 @@ DirectoryIndex index.html
 
 # HTML pages: NEVER cache — always revalidate so visitors get latest content
 <IfModule mod_headers.c>
+  <FilesMatch "^(404|_not-found)\.html$">
+    Header always set X-Robots-Tag "noindex, nofollow"
+  </FilesMatch>
+
   <FilesMatch "\.(html|htm)$">
     Header set Cache-Control "no-cache, no-store, must-revalidate"
     Header set Pragma "no-cache"

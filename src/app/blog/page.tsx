@@ -13,19 +13,30 @@ export const metadata: Metadata = {
   },
 };
 export default function BlogArchivePage() {
-  const staticBlog = {
-    slug: "goat-farm-shed-design",
-    title: "Goat Farm Shed Design: Types, Cost & Construction Guide",
-    image: "/images/blog/goat-farm-shed-design-guide.jpg",
-    imageAlt: "Goat farm shed design featuring an elevated steel structure, green and white metal roofing, open ventilation and goats inside the shed by KPN Roofing Sheds.",
-    category: "Guides",
-    created_at: "2026-12-10T00:00:00.000Z",
-    read_time: "6 min read",
-    content: "Compare goat farm shed designs, space needs, roofing, flooring and cost per sq.ft. Plan a durable goat shed with KPN Roofing Sheds.",
-    author: "KPN Roofing Sheds"
-  };
-
-  const posts = [staticBlog];
+  const posts = [
+    {
+      slug: "cow-farm-shed-design",
+      title: "Cow Farm Shed Design: Types, Space Requirements & Construction Guide",
+      image: "/images/blog/cow-farm-shed-design-guide.jpg",
+      imageAlt: "Modern cow farm shed design featuring a steel structure, green and white metal roofing, open ventilation and dairy cows inside the shed by KPN Roofing Sheds.",
+      category: "Guides",
+      created_at: "2026-12-11T00:00:00.000Z",
+      read_time: "6 min read",
+      content: "Explore cow farm shed design types, space per cow, roofing, flooring and drainage tips to plan a clean, comfortable dairy shed.",
+      author: "KPN Roofing Sheds"
+    },
+    {
+      slug: "goat-farm-shed-design",
+      title: "Goat Farm Shed Design: Types, Cost & Construction Guide",
+      image: "/images/blog/goat-farm-shed-design-guide.jpg",
+      imageAlt: "Goat farm shed design featuring an elevated steel structure, green and white metal roofing, open ventilation and goats inside the shed by KPN Roofing Sheds.",
+      category: "Guides",
+      created_at: "2026-12-10T00:00:00.000Z",
+      read_time: "6 min read",
+      content: "Compare goat farm shed designs, space needs, roofing, flooring and cost per sq.ft. Plan a durable goat shed with KPN Roofing Sheds.",
+      author: "KPN Roofing Sheds"
+    }
+  ];
 
   return (
     <div className="min-h-screen bg-[#f8f9fa] text-[#111] selection:bg-[#ffcc00] selection:text-[#111] flex flex-col font-sans">

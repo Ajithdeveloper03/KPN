@@ -22,7 +22,7 @@ export default function ContactLayout({
             "@context": "https://schema.org",
             "@type": "ContactPage",
             "name": "Contact KPN Roofing Shed",
-            "url": "https://kpnroofingsheds.com/contact",
+            "url": "https://kpnroofingsheds.com/contact/",
             "description": "Get in touch with KPN Roofing Shed for all your industrial, agricultural, and residential roofing needs in India.",
             "mainEntity": {
               "@type": "LocalBusiness",

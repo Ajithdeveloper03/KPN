@@ -129,7 +129,7 @@ export default function GoatFarmShedPage() {
                 "name": "What is the cost per sq.ft for a goat farm shed?",
                 "acceptedAnswer": {
                   "@type": "Answer",
-                  "text": "Rs 599/sq.ft for Basic, Rs 699/sq.ft for MS, and Rs 799/sq.ft for Premium specification, depending on flooring and roofing material."
+                  "text": "Rs 599 per sq.ft for Basic, Rs 699 per sq.ft for MS, and Rs 799 per sq.ft for Premium specification, depending on flooring and roofing material."
                 }
               },
               {
@@ -260,7 +260,7 @@ export default function GoatFarmShedPage() {
             <div className="bg-white rounded-3xl p-8 border border-gray-100 shadow-sm hover:shadow-xl hover:-translate-y-2 transition-all relative overflow-hidden">
               <div className="absolute top-0 right-0 bg-gray-100 text-gray-600 font-bold px-4 py-1 rounded-bl-xl text-sm">Economy</div>
               <h3 className="text-2xl font-bold text-[#2d3436] mb-2">Basic</h3>
-              <div className="text-[#e67e22] text-4xl font-extrabold mb-6">Rs 599<span className="text-lg text-gray-500 font-medium">/sq.ft</span></div>
+              <div className="text-[#e67e22] text-4xl font-extrabold mb-6">Rs 599<span className="text-lg text-gray-500 font-medium"> / sq.ft</span></div>
               <ul className="space-y-4 mb-8">
                 <li className="flex items-start gap-3"><CheckCircle2 className="text-green-500 shrink-0 mt-0.5" size={20}/> <span className="text-gray-700 font-medium">Standard steel frame</span></li>
                 <li className="flex items-start gap-3"><CheckCircle2 className="text-green-500 shrink-0 mt-0.5" size={20}/> <span className="text-gray-700 font-medium">GI sheet roofing</span></li>
@@ -272,7 +272,7 @@ export default function GoatFarmShedPage() {
             <div className="bg-gradient-to-b from-[#2c3e50] to-[#1a252f] rounded-3xl p-8 border border-[#34495e] shadow-2xl hover:-translate-y-2 transition-all relative transform md:scale-105 z-10 text-white">
               <div className="absolute top-0 right-0 bg-[#e67e22] text-white font-bold px-4 py-1 rounded-bl-xl text-sm shadow-md">Most Popular</div>
               <h3 className="text-2xl font-bold text-white mb-2">MS (Mild Steel)</h3>
-              <div className="text-[#f39c12] text-4xl font-extrabold mb-6">Rs 699<span className="text-lg text-gray-400 font-medium">/sq.ft</span></div>
+              <div className="text-[#f39c12] text-4xl font-extrabold mb-6">Rs 699<span className="text-lg text-gray-400 font-medium"> / sq.ft</span></div>
               <ul className="space-y-4 mb-8">
                 <li className="flex items-start gap-3"><CheckCircle2 className="text-[#f39c12] shrink-0 mt-0.5" size={20}/> <span className="text-gray-200 font-medium">Reinforced MS frame</span></li>
                 <li className="flex items-start gap-3"><CheckCircle2 className="text-[#f39c12] shrink-0 mt-0.5" size={20}/> <span className="text-gray-200 font-medium">Upgraded roofing</span></li>
@@ -284,7 +284,7 @@ export default function GoatFarmShedPage() {
             <div className="bg-white rounded-3xl p-8 border border-gray-100 shadow-sm hover:shadow-xl hover:-translate-y-2 transition-all relative overflow-hidden">
               <div className="absolute top-0 right-0 bg-[#e74c3c]/10 text-[#e74c3c] font-bold px-4 py-1 rounded-bl-xl text-sm">Best Protection</div>
               <h3 className="text-2xl font-bold text-[#2d3436] mb-2">Premium</h3>
-              <div className="text-[#e67e22] text-4xl font-extrabold mb-6">Rs 799<span className="text-lg text-gray-500 font-medium">/sq.ft</span></div>
+              <div className="text-[#e67e22] text-4xl font-extrabold mb-6">Rs 799<span className="text-lg text-gray-500 font-medium"> / sq.ft</span></div>
               <ul className="space-y-4 mb-8">
                 <li className="flex items-start gap-3"><CheckCircle2 className="text-green-500 shrink-0 mt-0.5" size={20}/> <span className="text-gray-700 font-medium">Apollo-brand steel frame</span></li>
                 <li className="flex items-start gap-3"><CheckCircle2 className="text-green-500 shrink-0 mt-0.5" size={20}/> <span className="text-gray-700 font-medium">Heat-reflective sheets</span></li>
@@ -503,7 +503,7 @@ export default function GoatFarmShedPage() {
             
             <div className="space-y-6">
               {[
-                { q: "What is the cost per sq.ft for a goat farm shed?", a: "Rs 599/sq.ft for Basic, Rs 699/sq.ft for MS, and Rs 799/sq.ft for Premium specification, depending on flooring and roofing material." },
+                { q: "What is the cost per sq.ft for a goat farm shed?", a: "Rs 599 per sq.ft for Basic, Rs 699 per sq.ft for MS, and Rs 799 per sq.ft for Premium specification, depending on flooring and roofing material." },
                 { q: "What is the minimum shed size you build?", a: "1440 sq.ft in Tamil Nadu and 2400 sq.ft in other states." },
                 { q: "Why elevated slatted flooring instead of ground flooring?", a: "It helps maintain a drier floor, supports better shed hygiene, and reduces the cleaning effort associated with waste accumulation." },
                 { q: "Is the slatted flooring outsourced?", a: "No — it's manufactured in-house at our Coimbatore facility using virgin raw material (not recycled), and comes with a 3-year replacement plus 10-year warranty." },

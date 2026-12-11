@@ -9,7 +9,7 @@ const testimonials = [
     role: "Industrial Client — Trichy",
     property: "Industrial & Home Shed Works",
     quote: "Excellent service from KPN Roofing Shed. They completed our Roofing Shed Construction in Trichy with strong materials and perfect finishing. Highly recommended for industrial and home shed works.",
-    rating: 5.0,
+    rating: 4.9,
     bgImage: "/images/services/factory4.webp",
     avatar: "/images/animal2.webp"
   },
@@ -18,7 +18,7 @@ const testimonials = [
     role: "Home Owner",
     property: "Terrace Roofing Shed",
     quote: "KPN Roofing Shed done terrace shed with excellent quality materials. Really valuable and worth every rupee. The workmanship was top-notch and completed on time.",
-    rating: 5.0,
+    rating: 4.9,
     bgImage: "/images/goat2.webp",
     avatar: "/images/goat2.webp"
   },
@@ -27,7 +27,7 @@ const testimonials = [
     role: "Goat Farm Owner",
     property: "Farm Shed Flooring",
     quote: "I bought flooring for my goat shed from KPN — it is a really good product. Durable, easy to clean, and the farm animals are comfortable. Very satisfied with the purchase.",
-    rating: 5.0,
+    rating: 4.9,
     bgImage: "/images/terrace.webp",
     avatar: "/images/animal2.webp"
   },
@@ -36,7 +36,7 @@ const testimonials = [
     role: "Residential Client",
     property: "Home Roofing Project",
     quote: "I recently bought a flooring product from KPN — it is good in quality and the service was very good. The team was responsive and the installation was smooth from start to finish.",
-    rating: 5.0,
+    rating: 4.9,
     bgImage: "/images/factory.webp",
     avatar: "/images/goat1.webp"
   }
@@ -44,16 +44,33 @@ const testimonials = [
 
 function StarRating({ rating }: { rating: number }) {
   return (
-    <div className="flex gap-0.5">
-      {[1,2,3,4,5].map((i) => (
-        <Star
-          key={i}
-          size={16}
-          className="text-[#ffe600]"
-          fill={i <= Math.round(rating) ? "currentColor" : "none"}
-          stroke={i <= Math.round(rating) ? "none" : "currentColor"}
-        />
-      ))}
+    <div className="flex gap-0.5" aria-label={`Rated ${rating.toFixed(1)} out of 5.0`}>
+      {[1, 2, 3, 4, 5].map((i) => {
+        const fillPercent = Math.max(0, Math.min(100, (rating - (i - 1)) * 100));
+        return (
+          <div key={i} className="relative w-4 h-4">
+            <Star
+              size={16}
+              className="text-slate-200"
+              fill="currentColor"
+              stroke="none"
+            />
+            {fillPercent > 0 && (
+              <div
+                className="absolute inset-0 overflow-hidden"
+                style={{ clipPath: `inset(0 ${100 - fillPercent}% 0 0)` }}
+              >
+                <Star
+                  size={16}
+                  className="text-[#ffe600]"
+                  fill="currentColor"
+                  stroke="none"
+                />
+              </div>
+            )}
+          </div>
+        );
+      })}
     </div>
   );
 }
@@ -166,35 +183,6 @@ export default function TestimonialsSection() {
           </div>
         </div>
       </div>
-
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{
-          __html: JSON.stringify({
-            "@context": "https://schema.org",
-            "@type": "LocalBusiness",
-            "@id": "https://kpnroofingsheds.com/#localbusiness",
-            "name": "KPN Roofing Shed",
-            "aggregateRating": {
-              "@type": "AggregateRating",
-              "ratingValue": "5.0",
-              "reviewCount": testimonials.length.toString()
-            },
-            "review": testimonials.map(t => ({
-              "@type": "Review",
-              "author": {
-                "@type": "Person",
-                "name": t.name
-              },
-              "reviewRating": {
-                "@type": "Rating",
-                "ratingValue": t.rating.toString()
-              },
-              "reviewBody": t.quote
-            }))
-          })
-        }}
-      />
     </section>
   );
 }

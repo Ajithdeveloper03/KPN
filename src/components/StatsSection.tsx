@@ -24,7 +24,7 @@ const statsCards = [
     img: "/images/services/factory7.webp"
   },
   {
-    title: "upto ₹599/sq.ft",
+    title: "upto ₹599 / sq.ft",
     desc: "High-quality goat farm sheds tailored to your needs.",
     color: "#062088",
     img: "/images/goat2.webp"

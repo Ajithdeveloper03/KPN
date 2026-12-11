@@ -9,7 +9,8 @@ import BlogFAQ from "@/components/BlogFAQ";
 
 export async function generateStaticParams() {
   return [
-    { slug: "goat-farm-shed-design" }
+    { slug: "goat-farm-shed-design" },
+    { slug: "cow-farm-shed-design" }
   ];
 }
 
@@ -46,6 +47,37 @@ export async function generateMetadata({
           {
             url: "https://kpnroofingsheds.com/images/blog/goat-farm-shed-design-guide.jpg",
             alt: "Goat farm shed design featuring an elevated steel structure, green and white metal roofing, open ventilation and goats inside the shed by KPN Roofing Sheds.",
+          },
+        ],
+      },
+    };
+  }
+
+  if (slug === "cow-farm-shed-design") {
+    return {
+      title: "Cow Farm Shed Design: Types, Space & Construction Guide",
+      description:
+        "Explore cow farm shed design types, space per cow, roofing, flooring and drainage tips to plan a clean, comfortable dairy shed.",
+      keywords: [
+        "cow farm shed design",
+        "dairy farm shed design",
+        "cow shed construction",
+        "cattle shed",
+        "cow farm roofing",
+      ],
+      alternates: {
+        canonical: "https://kpnroofingsheds.com/blog/cow-farm-shed-design/",
+      },
+      openGraph: {
+        title: "Cow Farm Shed Design: Types, Space & Construction Guide",
+        description:
+          "Explore cow farm shed design types, space per cow, roofing, flooring and drainage tips to plan a clean, comfortable dairy shed.",
+        url: "https://kpnroofingsheds.com/blog/cow-farm-shed-design/",
+        type: "article",
+        images: [
+          {
+            url: "https://kpnroofingsheds.com/images/blog/cow-farm-shed-design-guide.jpg",
+            alt: "Modern cow farm shed design featuring a steel structure, green and white metal roofing, open ventilation and dairy cows inside the shed by KPN Roofing Sheds.",
           },
         ],
       },
@@ -202,6 +234,155 @@ export default async function BlogDetailsPage({
       read_time: "6 min read",
       category: "Guides",
     };
+  } else if (slug === "cow-farm-shed-design") {
+    post = {
+      title: "Cow Farm Shed Design: Types, Space Requirements & Construction Guide",
+      content: `
+        <h2 id="introduction" class="text-2xl md:text-3xl font-extrabold text-[#111] mt-12 mb-6 flex items-center gap-3"><span class="flex items-center justify-center w-10 h-10 rounded-xl bg-[#ee0000]/10 text-[#ee0000] text-lg shrink-0">1</span>Introduction</h2>
+        <p class="text-[17px] leading-[1.8] text-slate-600 mb-4 font-medium">The best cow farm shed design depends on your herd size, climate and land. In warm regions of India, an open-sided loose housing shed is a common choice, with 3.5 sq.m (about 38 sq.ft) of covered space and 7 sq.m (about 75 sq.ft) of open space per adult cow.</p>
+        <p class="text-[17px] leading-[1.8] text-slate-600 mb-6 font-medium">This guide explains shed types, space, direction, roofing and flooring, so you can plan before you build.</p>
+
+        <h2 id="what-is-a-cow-farm-shed" class="text-2xl md:text-3xl font-extrabold text-[#111] mt-12 mb-6 flex items-center gap-3"><span class="flex items-center justify-center w-10 h-10 rounded-xl bg-[#ee0000]/10 text-[#ee0000] text-lg shrink-0">2</span>What Is a Cow Farm Shed?</h2>
+        <p class="text-[17px] leading-[1.8] text-slate-600 mb-6 font-medium">A cow farm shed is a structure that gives dairy cattle shelter and separate spaces for resting, feeding and drinking. A good one also has drainage, an open movement area and separate pens for calves and sick animals.</p>
+
+        <h2 id="why-is-proper-cow-shed-design-important" class="text-2xl md:text-3xl font-extrabold text-[#111] mt-12 mb-6 flex items-center gap-3"><span class="flex items-center justify-center w-10 h-10 rounded-xl bg-[#ee0000]/10 text-[#ee0000] text-lg shrink-0">3</span>Why Is Proper Cow Shed Design Important?</h2>
+        <img src="/images/blog/why-proper-cow-shed-design-important.jpg" alt="Proper cow farm shed design featuring a spacious green and white metal roofing structure, excellent ventilation, ceiling fans, cattle feeding area, and comfortable housing for dairy cows by KPN Roofing Shed." class="w-full max-w-[850px] h-auto object-cover rounded-[2rem] shadow-[0_20px_50px_rgba(0,0,0,0.08)] my-8" />
+        <ul class="space-y-4 mb-8 bg-[#f8f9fc] p-8 rounded-2xl border border-slate-100">
+          <li class="flex items-start gap-3"><span class="text-[#ee0000] mt-1 font-bold">✓</span><span class="text-[17px] leading-[1.7] text-slate-700 font-medium"><strong>Weather protection:</strong> Shields cattle from sun, rain and strong wind.</span></li>
+          <li class="flex items-start gap-3"><span class="text-[#ee0000] mt-1 font-bold">✓</span><span class="text-[17px] leading-[1.7] text-slate-700 font-medium"><strong>Ventilation:</strong> Removes excess heat and moisture.</span></li>
+          <li class="flex items-start gap-3"><span class="text-[#ee0000] mt-1 font-bold">✓</span><span class="text-[17px] leading-[1.7] text-slate-700 font-medium"><strong>Hygiene:</strong> Makes dung and urine easier to clear.</span></li>
+          <li class="flex items-start gap-3"><span class="text-[#ee0000] mt-1 font-bold">✓</span><span class="text-[17px] leading-[1.7] text-slate-700 font-medium"><strong>Management:</strong> Simplifies feeding, watering and cleaning.</span></li>
+          <li class="flex items-start gap-3"><span class="text-[#ee0000] mt-1 font-bold">✓</span><span class="text-[17px] leading-[1.7] text-slate-700 font-medium"><strong>Comfort:</strong> Gives cows room to stand, walk and lie down.</span></li>
+        </ul>
+
+        <h2 id="types-of-cow-farm-shed-designs" class="text-2xl md:text-3xl font-extrabold text-[#111] mt-12 mb-6 flex items-center gap-3"><span class="flex items-center justify-center w-10 h-10 rounded-xl bg-[#ee0000]/10 text-[#ee0000] text-lg shrink-0">4</span>What Are the Types of Cow Farm Shed Designs?</h2>
+        <div class="overflow-x-auto my-8 rounded-2xl border border-slate-200 shadow-sm">
+          <table class="w-full text-left border-collapse bg-white text-[15px]">
+            <thead>
+              <tr class="bg-[#062088] text-white">
+                <th class="py-4 px-5 font-bold">Shed Type</th>
+                <th class="py-4 px-5 font-bold">Best For</th>
+                <th class="py-4 px-5 font-bold">Advantage</th>
+                <th class="py-4 px-5 font-bold">Limitation</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-slate-100 text-slate-700 font-medium">
+              <tr class="hover:bg-slate-50"><td class="py-3.5 px-5 font-bold text-[#111]">Open-sided</td><td class="py-3.5 px-5">Warm climates</td><td class="py-3.5 px-5">Natural airflow</td><td class="py-3.5 px-5">Needs protection from driving rain</td></tr>
+              <tr class="hover:bg-slate-50"><td class="py-3.5 px-5 font-bold text-[#111]">Loose housing</td><td class="py-3.5 px-5">Farms with spare land</td><td class="py-3.5 px-5">Cows move freely</td><td class="py-3.5 px-5">Needs more area</td></tr>
+              <tr class="hover:bg-slate-50"><td class="py-3.5 px-5 font-bold text-[#111]">Conventional (tied stall)</td><td class="py-3.5 px-5">Limited land</td><td class="py-3.5 px-5">Individual feeding and care</td><td class="py-3.5 px-5">Restricts movement</td></tr>
+              <tr class="hover:bg-slate-50"><td class="py-3.5 px-5 font-bold text-[#111]">Single-row</td><td class="py-3.5 px-5">Small herds</td><td class="py-3.5 px-5">Simple layout</td><td class="py-3.5 px-5">Long shed as the herd grows</td></tr>
+              <tr class="hover:bg-slate-50"><td class="py-3.5 px-5 font-bold text-[#111]">Double-row</td><td class="py-3.5 px-5">Larger herds</td><td class="py-3.5 px-5">Efficient use of space</td><td class="py-3.5 px-5">Needs careful drainage planning</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="text-[17px] leading-[1.8] text-slate-600 mb-6 font-medium">Double-row sheds are arranged head-to-head, with cows facing a central feeding passage, or tail-to-tail, with a central passage behind them for milking and cleaning.</p>
+
+        <h2 id="how-much-space-does-each-cow-need" class="text-2xl md:text-3xl font-extrabold text-[#111] mt-12 mb-6 flex items-center gap-3"><span class="flex items-center justify-center w-10 h-10 rounded-xl bg-[#ee0000]/10 text-[#ee0000] text-lg shrink-0">5</span>How Much Space Does Each Cow Need?</h2>
+        <div class="overflow-x-auto my-6 rounded-2xl border border-slate-200 shadow-sm max-w-[680px]">
+          <table class="w-full text-left border-collapse bg-white text-[15px]">
+            <thead>
+              <tr class="bg-[#062088] text-white">
+                <th class="py-4 px-5 font-bold">Animal</th>
+                <th class="py-4 px-5 font-bold">Covered Area</th>
+                <th class="py-4 px-5 font-bold">Open Area</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-slate-100 text-slate-700 font-medium">
+              <tr class="hover:bg-slate-50"><td class="py-3.5 px-5 font-bold text-[#111]">Adult cow</td><td class="py-3.5 px-5">3.5 sq.m (38 sq.ft)</td><td class="py-3.5 px-5">7 sq.m (75 sq.ft)</td></tr>
+              <tr class="hover:bg-slate-50"><td class="py-3.5 px-5 font-bold text-[#111]">Young stock / heifer</td><td class="py-3.5 px-5">2 sq.m (22 sq.ft)</td><td class="py-3.5 px-5">4 sq.m (43 sq.ft)</td></tr>
+              <tr class="hover:bg-slate-50"><td class="py-3.5 px-5 font-bold text-[#111]">Calf</td><td class="py-3.5 px-5">1 sq.m (11 sq.ft)</td><td class="py-3.5 px-5">2 sq.m (22 sq.ft)</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="text-[17px] leading-[1.8] text-slate-600 mb-6 font-medium">These are general figures for loose housing. Add extra room for feeding passages, water troughs and equipment.</p>
+
+        <h2 id="which-direction-should-a-cow-shed-face" class="text-2xl md:text-3xl font-extrabold text-[#111] mt-12 mb-6 flex items-center gap-3"><span class="flex items-center justify-center w-10 h-10 rounded-xl bg-[#ee0000]/10 text-[#ee0000] text-lg shrink-0">6</span>Which Direction Should a Cow Shed Face?</h2>
+        <p class="text-[17px] leading-[1.8] text-slate-600 mb-6 font-medium">Keep the long side of the shed east to west in most parts of India. In coastal and desert areas, place the long side across the prevailing wind. Hilly regions need a layout suited to local conditions.</p>
+
+        <h2 id="what-should-you-check-before-construction" class="text-2xl md:text-3xl font-extrabold text-[#111] mt-12 mb-6 flex items-center gap-3"><span class="flex items-center justify-center w-10 h-10 rounded-xl bg-[#ee0000]/10 text-[#ee0000] text-lg shrink-0">7</span>What Should You Check Before Construction?</h2>
+        <ol class="space-y-4 mb-8 bg-[#f8f9fc] p-8 rounded-2xl border border-slate-100 list-none">
+          <li class="flex items-start gap-3"><span class="flex items-center justify-center w-7 h-7 rounded-full bg-[#062088] text-white text-sm font-bold shrink-0 mt-0.5">1</span><span class="text-[17px] leading-[1.7] text-slate-700 font-medium"><strong>Location:</strong> Choose raised, well-drained land with water and electricity.</span></li>
+          <li class="flex items-start gap-3"><span class="flex items-center justify-center w-7 h-7 rounded-full bg-[#062088] text-white text-sm font-bold shrink-0 mt-0.5">2</span><span class="text-[17px] leading-[1.7] text-slate-700 font-medium"><strong>Ventilation:</strong> Keep sides open where suitable and give enough roof height.</span></li>
+          <li class="flex items-start gap-3"><span class="flex items-center justify-center w-7 h-7 rounded-full bg-[#062088] text-white text-sm font-bold shrink-0 mt-0.5">3</span><span class="text-[17px] leading-[1.7] text-slate-700 font-medium"><strong>Flooring:</strong> Use durable, non-slip flooring such as rough-finished concrete.</span></li>
+          <li class="flex items-start gap-3"><span class="flex items-center justify-center w-7 h-7 rounded-full bg-[#062088] text-white text-sm font-bold shrink-0 mt-0.5">4</span><span class="text-[17px] leading-[1.7] text-slate-700 font-medium"><strong>Drainage:</strong> Slope the floor towards the drain to avoid stagnation.</span></li>
+          <li class="flex items-start gap-3"><span class="flex items-center justify-center w-7 h-7 rounded-full bg-[#062088] text-white text-sm font-bold shrink-0 mt-0.5">5</span><span class="text-[17px] leading-[1.7] text-slate-700 font-medium"><strong>Feed and water:</strong> Provide easy access without crowding.</span></li>
+          <li class="flex items-start gap-3"><span class="flex items-center justify-center w-7 h-7 rounded-full bg-[#062088] text-white text-sm font-bold shrink-0 mt-0.5">6</span><span class="text-[17px] leading-[1.7] text-slate-700 font-medium"><strong>Calf pens:</strong> Plan separate, easy-to-clean spaces.</span></li>
+        </ol>
+
+        <h2 id="which-roofing-is-suitable-for-a-dairy-farm-shed" class="text-2xl md:text-3xl font-extrabold text-[#111] mt-12 mb-6 flex items-center gap-3"><span class="flex items-center justify-center w-10 h-10 rounded-xl bg-[#ee0000]/10 text-[#ee0000] text-lg shrink-0">8</span>Which Roofing Is Suitable for a Dairy Farm Shed?</h2>
+        <div class="overflow-x-auto my-8 rounded-2xl border border-slate-200 shadow-sm">
+          <table class="w-full text-left border-collapse bg-white text-[15px]">
+            <thead>
+              <tr class="bg-[#062088] text-white">
+                <th class="py-4 px-5 font-bold">Roofing</th>
+                <th class="py-4 px-5 font-bold">Strength</th>
+                <th class="py-4 px-5 font-bold">Consider</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-slate-100 text-slate-700 font-medium">
+              <tr class="hover:bg-slate-50"><td class="py-3.5 px-5 font-bold text-[#111]">Metal sheets</td><td class="py-3.5 px-5">Durable, suits large spans</td><td class="py-3.5 px-5">Can heat up without enough height or insulation</td></tr>
+              <tr class="hover:bg-slate-50"><td class="py-3.5 px-5 font-bold text-[#111]">Insulated sheets</td><td class="py-3.5 px-5">Reduces heat transfer</td><td class="py-3.5 px-5">Higher cost</td></tr>
+              <tr class="hover:bg-slate-50"><td class="py-3.5 px-5 font-bold text-[#111]">Tiles or thatch</td><td class="py-3.5 px-5">Locally available</td><td class="py-3.5 px-5">More maintenance</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h2 id="what-mistakes-should-you-avoid" class="text-2xl md:text-3xl font-extrabold text-[#111] mt-12 mb-6 flex items-center gap-3"><span class="flex items-center justify-center w-10 h-10 rounded-xl bg-[#ee0000]/10 text-[#ee0000] text-lg shrink-0">9</span>What Mistakes Should You Avoid?</h2>
+        <ul class="space-y-4 mb-8 bg-[#f8f9fc] p-8 rounded-2xl border border-slate-100">
+          <li class="flex items-start gap-3"><span class="text-[#ee0000] mt-1 font-bold">✕</span><span class="text-[17px] leading-[1.7] text-slate-700 font-medium">Overcrowding the shed</span></li>
+          <li class="flex items-start gap-3"><span class="text-[#ee0000] mt-1 font-bold">✕</span><span class="text-[17px] leading-[1.7] text-slate-700 font-medium">Poor airflow</span></li>
+          <li class="flex items-start gap-3"><span class="text-[#ee0000] mt-1 font-bold">✕</span><span class="text-[17px] leading-[1.7] text-slate-700 font-medium">Water stagnation</span></li>
+          <li class="flex items-start gap-3"><span class="text-[#ee0000] mt-1 font-bold">✕</span><span class="text-[17px] leading-[1.7] text-slate-700 font-medium">Smooth, slippery floors</span></li>
+          <li class="flex items-start gap-3"><span class="text-[#ee0000] mt-1 font-bold">✕</span><span class="text-[17px] leading-[1.7] text-slate-700 font-medium">Leaving no room for expansion</span></li>
+        </ul>
+
+        <h2 id="conclusion" class="text-2xl md:text-3xl font-extrabold text-[#111] mt-12 mb-6 flex items-center gap-3"><span class="flex items-center justify-center w-10 h-10 rounded-xl bg-[#ee0000]/10 text-[#ee0000] text-lg shrink-0">10</span>Conclusion</h2>
+        <p class="text-[17px] leading-[1.8] text-slate-600 mb-6 font-medium">Plan space, direction, ventilation and drainage first, then choose the roofing and layout. KPN Roofing Sheds builds customised agricultural sheds. <a href="/services/agriculture-animal-husbandry-sheds/cow-dairy-farm-shed/" class="text-[#062088] font-bold underline hover:text-[#ee0000] transition-colors">Explore our dairy farm shed solutions</a> or <a href="/contact/" class="text-[#062088] font-bold underline hover:text-[#ee0000] transition-colors">contact us</a>.</p>
+
+        <h2 id="faqs" class="text-2xl md:text-3xl font-extrabold text-[#111] mt-12 mb-6 flex items-center gap-3"><span class="flex items-center justify-center w-10 h-10 rounded-xl bg-[#ee0000]/10 text-[#ee0000] text-lg shrink-0">11</span>Frequently Asked Questions</h2>
+        <div id="faq-mount-point"></div>
+      `,
+      faqs: [
+        {
+          question: "What is the best design for a cow farm shed?",
+          answer: "An open-sided loose housing shed is a common choice in warm regions. The right design depends on climate, herd size and land.",
+        },
+        {
+          question: "How much space does an adult cow need?",
+          answer: "About 3.5 sq.m (38 sq.ft) covered and 7 sq.m (75 sq.ft) open in a loose housing system.",
+        },
+        {
+          question: "Which direction is best for a cow shed?",
+          answer: "The long side should generally run east to west. Coastal and desert sites should consider wind direction.",
+        },
+        {
+          question: "What decides the cost of a cow shed per sq.ft?",
+          answer: "Shed size, steel structure, roofing material, flooring and location affect the cost. Ask for a site-based quotation.",
+        },
+        {
+          question: "What flooring is suitable for a cow shed?",
+          answer: "Durable, non-slip flooring with a proper slope, such as rough-finished concrete.",
+        },
+        {
+          question: "Can a cow farm shed be customised?",
+          answer: "Yes. Size, roofing, layout, feeding areas and drainage can be planned around your farm.",
+        },
+        {
+          question: "What is the ideal height of a cow shed?",
+          answer: "The suitable shed height depends on the local climate, roofing material and ventilation requirements. It should allow adequate airflow and comfortable movement.",
+        },
+        {
+          question: "How much feeding space does an adult cow need?",
+          answer: "TNAU recommends approximately 60–75 cm of manger space per adult cattle.",
+        },
+      ],
+      image: "/images/blog/cow-farm-shed-design-guide.jpg",
+      imageAlt: "Modern cow farm shed design featuring a steel structure, green and white metal roofing, open ventilation and dairy cows inside the shed by KPN Roofing Sheds.",
+      author: "KPN Roofing Sheds",
+      created_at: "2026-12-11T00:00:00.000Z",
+      read_time: "6 min read",
+      category: "Guides",
+    };
   } else {
     // Fallback placeholder for any other slug
     post = {
@@ -305,23 +486,6 @@ export default async function BlogDetailsPage({
 
             {/* Main Content (Left) */}
             <div className="w-full lg:w-[68%]">
-              
-              {/* Share Buttons */}
-              <div className="flex items-center gap-3 mb-10 pb-10 border-b border-slate-200">
-                <span className="text-sm font-bold text-slate-400 uppercase tracking-wider hidden sm:block mr-4">
-                  Share Article
-                </span>
-                <button id="page-button-113" className="w-11 h-11 rounded-full bg-[#f8f9fc] border border-slate-200 flex items-center justify-center text-slate-600 hover:bg-[#1877F2] hover:text-white hover:border-[#1877F2] transition-all shrink-0">
-                  <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M9.198 21.5h4v-8.01h3.604l.396-3.98h-4V7.5a1 1 0 0 1 1-1h3v-4h-3a5 5 0 0 0-5 5v2.01h-2l-.396 3.98h2.396v8.01Z" /></svg>
-                </button>
-                <button id="page-button-114" className="w-11 h-11 rounded-full bg-[#f8f9fc] border border-slate-200 flex items-center justify-center text-slate-600 hover:bg-[#1DA1F2] hover:text-white hover:border-[#1DA1F2] transition-all shrink-0">
-                  <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M23.953 4.57a10 10 0 01-2.825.775 4.958 4.958 0 002.163-2.723c-.951.555-2.005.959-3.127 1.184a4.92 4.92 0 00-8.384 4.482C7.69 8.095 4.067 6.13 1.64 3.162a4.822 4.822 0 00-.666 2.475c0 1.71.87 3.213 2.188 4.096a4.904 4.904 0 01-2.228-.616v.06a4.923 4.923 0 003.946 4.827 4.996 4.996 0 01-2.212.085 4.936 4.936 0 004.604 3.417 9.867 9.867 0 01-6.102 2.105c-.39 0-.779-.023-1.17-.067a13.995 13.995 0 007.557 2.209c9.053 0 13.998-7.496 13.998-13.985 0-.21 0-.42-.015-.63A9.935 9.935 0 0024 4.59z"/></svg>
-                </button>
-                <button id="page-button-115" className="w-11 h-11 rounded-full bg-[#f8f9fc] border border-slate-200 flex items-center justify-center text-slate-600 hover:bg-[#0A66C2] hover:text-white hover:border-[#0A66C2] transition-all shrink-0">
-                  <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
-                </button>
-              </div>
-
               {/* Dynamic Content Injection */}
               {post.content.split('<div id="faq-mount-point"></div>').map((part: string, index: number, array: string[]) => (
                 <React.Fragment key={index}>

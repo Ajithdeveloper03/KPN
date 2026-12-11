@@ -87,7 +87,7 @@ export default function GalleryPage() {
             "@context": "https://schema.org",
             "@type": "ImageGallery",
             "name": "KPN Roofing Shed Projects Gallery",
-            "url": "https://kpnroofingsheds.com/gallery",
+            "url": "https://kpnroofingsheds.com/gallery/",
             "about": "Explore our extensive portfolio of premium roofing sheds, ranging from massive industrial complexes to bespoke residential structures.",
             "image": galleryItems.map(item => ({
               "@type": "ImageObject",

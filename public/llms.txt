@@ -62,11 +62,11 @@ KPN Roofing Shed supports students, athletes, sports activities, and traditional
 ## Main Pages
 
 - [Home](https://kpnroofingsheds.com/)
-- [About Us](https://kpnroofingsheds.com/about-us)
-- [Contact](https://kpnroofingsheds.com/contact)
-- [Gallery](https://kpnroofingsheds.com/gallery)
-- [Blog](https://kpnroofingsheds.com/blog)
-- [Corporate Social Responsibility](https://kpnroofingsheds.com/corporate-social-responsibility)
+- [About Us](https://kpnroofingsheds.com/about-us/)
+- [Contact](https://kpnroofingsheds.com/contact/)
+- [Gallery](https://kpnroofingsheds.com/gallery/)
+- [Blog](https://kpnroofingsheds.com/blog/)
+- [Corporate Social Responsibility](https://kpnroofingsheds.com/corporate-social-responsibility/)
 
 ## Agriculture & Animal Husbandry Sub-Pages
 
@@ -96,17 +96,17 @@ KPN Roofing Shed supports students, athletes, sports activities, and traditional
 - Mobile: +91-9788770786
 - Email: kpnroofingsheds@gmail.com
 - Website: https://kpnroofingsheds.com/
-- Contact Page: https://kpnroofingsheds.com/contact
+- Contact Page: https://kpnroofingsheds.com/contact/
 
 ## Location Pages
 
-- [Tamil Nadu](https://kpnroofingsheds.com/shed-construction-company-tamil-nadu)
-- [Bangalore / Karnataka](https://kpnroofingsheds.com/roofing-shed-contractors-bangalore-karnataka)
-- [Hyderabad / Telangana](https://kpnroofingsheds.com/shed-builders-hyderabad-telangana)
-- [Madhya Pradesh](https://kpnroofingsheds.com/shed-builders-madhya-pradesh)
-- [Maharashtra](https://kpnroofingsheds.com/shed-builders-maharashtra)
-- [Rajasthan](https://kpnroofingsheds.com/shed-contractors-rajasthan)
-- [Uttar Pradesh](https://kpnroofingsheds.com/shed-construction-services-up)
+- [Tamil Nadu](https://kpnroofingsheds.com/shed-construction-company-tamil-nadu/)
+- [Bangalore / Karnataka](https://kpnroofingsheds.com/roofing-shed-contractors-bangalore-karnataka/)
+- [Hyderabad / Telangana](https://kpnroofingsheds.com/shed-builders-hyderabad-telangana/)
+- [Madhya Pradesh](https://kpnroofingsheds.com/shed-builders-madhya-pradesh/)
+- [Maharashtra](https://kpnroofingsheds.com/shed-builders-maharashtra/)
+- [Rajasthan](https://kpnroofingsheds.com/shed-contractors-rajasthan/)
+- [Uttar Pradesh](https://kpnroofingsheds.com/shed-construction-services-up/)
 
 ## Sitemap
 

@@ -186,7 +186,7 @@ export default function TerraceRoofingShedPage() {
                 <div className="space-y-8 relative z-10">
                   <div>
                     <p className="text-gray-400 text-sm font-semibold uppercase tracking-wider mb-2">Kerala Tile-Style Model</p>
-                    <p className="text-4xl md:text-5xl font-bold text-[#f1c40f]">₹500<span className="text-2xl text-gray-400 font-medium"> – </span>₹520<span className="text-xl text-gray-400 font-medium">/sq.ft</span></p>
+                    <p className="text-4xl md:text-5xl font-bold text-[#f1c40f]">₹500<span className="text-2xl text-gray-400 font-medium"> – </span>₹520<span className="text-xl text-gray-400 font-medium"> / sq.ft</span></p>
                   </div>
                   <hr className="border-white/10" />
                   <div>
