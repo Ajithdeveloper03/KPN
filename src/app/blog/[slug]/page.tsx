@@ -10,7 +10,8 @@ import BlogFAQ from "@/components/BlogFAQ";
 export async function generateStaticParams() {
   return [
     { slug: "goat-farm-shed-design" },
-    { slug: "cow-farm-shed-design" }
+    { slug: "cow-farm-shed-design" },
+    { slug: "poultry-farm-shed-design" }
   ];
 }
 
@@ -78,6 +79,38 @@ export async function generateMetadata({
           {
             url: "https://kpnroofingsheds.com/images/blog/cow-farm-shed-design-guide.jpg",
             alt: "Modern cow farm shed design featuring a steel structure, green and white metal roofing, open ventilation and dairy cows inside the shed by KPN Roofing Sheds.",
+          },
+        ],
+      },
+    };
+  }
+
+  if (slug === "poultry-farm-shed-design") {
+    return {
+      title: "Poultry Farm Shed Design: Types, Space & Construction Guide",
+      description:
+        "Explore poultry farm shed design types, space per bird, direction, roofing and ventilation tips to plan a clean, airy chicken shed.",
+      keywords: [
+        "poultry farm shed design",
+        "poultry shed construction",
+        "chicken farm shed",
+        "broiler shed design",
+        "layer poultry shed",
+        "poultry farm roofing",
+      ],
+      alternates: {
+        canonical: "https://kpnroofingsheds.com/blog/poultry-farm-shed-design/",
+      },
+      openGraph: {
+        title: "Poultry Farm Shed Design: Types, Space & Construction Guide",
+        description:
+          "Explore poultry farm shed design types, space per bird, direction, roofing and ventilation tips to plan a clean, airy chicken shed.",
+        url: "https://kpnroofingsheds.com/blog/poultry-farm-shed-design/",
+        type: "article",
+        images: [
+          {
+            url: "https://kpnroofingsheds.com/images/blog/poultry-farm-shed-design-guide.jpg",
+            alt: "Poultry farm shed design by KPN Roofing Shed featuring a modern steel structure, proper ventilation, spacious layout, and poultry farming facilities.",
           },
         ],
       },
@@ -199,11 +232,11 @@ export default async function BlogDetailsPage({
         <p class="text-[17px] leading-[1.8] text-slate-600 mb-4 font-medium">The company has 13+ years of experience and 1,000+ projects. Sheds carry a 10-year warranty, and the slatted flooring has a 3-year replacement warranty and 10-year guarantee.</p>
         <p class="text-[17px] leading-[1.8] text-slate-600 mb-6 font-medium">Explore our <a href="/services/agriculture-animal-husbandry-sheds/goat-farm-shed/" class="text-[#062088] font-bold underline hover:text-[#ee0000] transition-colors">goat farm shed builders page</a> and <a href="/services/agriculture-animal-husbandry-sheds/" class="text-[#062088] font-bold underline hover:text-[#ee0000] transition-colors">agriculture shed solutions</a>.</p>
 
-        <h2 id="conclusion" class="text-2xl md:text-3xl font-extrabold text-[#111] mt-12 mb-6 flex items-center gap-3"><span class="flex items-center justify-center w-10 h-10 rounded-xl bg-[#ee0000]/10 text-[#ee0000] text-lg shrink-0">9</span>Conclusion</h2>
-        <p class="text-[17px] leading-[1.8] text-slate-600 mb-6 font-medium">The right shed depends on your climate, herd size and budget. Plan ventilation, flooring and space first, and your goat farm infrastructure will be easier to manage for years. Planning a goat farm shed in India? <a href="/contact/" class="text-[#062088] font-bold underline hover:text-[#ee0000] transition-colors">Contact KPN Roofing Sheds</a> or call <a href="tel:+919788770786" class="text-[#062088] font-bold underline hover:text-[#ee0000] transition-colors">+91 97887 70786</a>.</p>
-
-        <h2 id="faqs" class="text-2xl md:text-3xl font-extrabold text-[#111] mt-12 mb-6 flex items-center gap-3"><span class="flex items-center justify-center w-10 h-10 rounded-xl bg-[#ee0000]/10 text-[#ee0000] text-lg shrink-0">10</span>Frequently Asked Questions</h2>
+        <h2 id="faqs" class="text-2xl md:text-3xl font-extrabold text-[#111] mt-12 mb-6 flex items-center gap-3"><span class="flex items-center justify-center w-10 h-10 rounded-xl bg-[#ee0000]/10 text-[#ee0000] text-lg shrink-0">9</span>Frequently Asked Questions</h2>
         <div id="faq-mount-point"></div>
+
+        <h2 id="conclusion" class="text-2xl md:text-3xl font-extrabold text-[#111] mt-12 mb-6 flex items-center gap-3"><span class="flex items-center justify-center w-10 h-10 rounded-xl bg-[#ee0000]/10 text-[#ee0000] text-lg shrink-0">10</span>Conclusion</h2>
+        <p class="text-[17px] leading-[1.8] text-slate-600 mb-6 font-medium">The right shed depends on your climate, herd size and budget. Plan ventilation, flooring and space first, and your goat farm infrastructure will be easier to manage for years. Planning a goat farm shed in India? <a href="/contact/" class="text-[#062088] font-bold underline hover:text-[#ee0000] transition-colors">Contact KPN Roofing Sheds</a> or call <a href="tel:+919788770786" class="text-[#062088] font-bold underline hover:text-[#ee0000] transition-colors">+91 97887 70786</a>.</p>
       `,
       faqs: [
         {
@@ -336,11 +369,11 @@ export default async function BlogDetailsPage({
           <li class="flex items-start gap-3"><span class="text-[#ee0000] mt-1 font-bold">✕</span><span class="text-[17px] leading-[1.7] text-slate-700 font-medium">Leaving no room for expansion</span></li>
         </ul>
 
-        <h2 id="conclusion" class="text-2xl md:text-3xl font-extrabold text-[#111] mt-12 mb-6 flex items-center gap-3"><span class="flex items-center justify-center w-10 h-10 rounded-xl bg-[#ee0000]/10 text-[#ee0000] text-lg shrink-0">10</span>Conclusion</h2>
-        <p class="text-[17px] leading-[1.8] text-slate-600 mb-6 font-medium">Plan space, direction, ventilation and drainage first, then choose the roofing and layout. KPN Roofing Sheds builds customised agricultural sheds. <a href="/services/agriculture-animal-husbandry-sheds/cow-dairy-farm-shed/" class="text-[#062088] font-bold underline hover:text-[#ee0000] transition-colors">Explore our dairy farm shed solutions</a> or <a href="/contact/" class="text-[#062088] font-bold underline hover:text-[#ee0000] transition-colors">contact us</a>.</p>
-
-        <h2 id="faqs" class="text-2xl md:text-3xl font-extrabold text-[#111] mt-12 mb-6 flex items-center gap-3"><span class="flex items-center justify-center w-10 h-10 rounded-xl bg-[#ee0000]/10 text-[#ee0000] text-lg shrink-0">11</span>Frequently Asked Questions</h2>
+        <h2 id="faqs" class="text-2xl md:text-3xl font-extrabold text-[#111] mt-12 mb-6 flex items-center gap-3"><span class="flex items-center justify-center w-10 h-10 rounded-xl bg-[#ee0000]/10 text-[#ee0000] text-lg shrink-0">10</span>Frequently Asked Questions</h2>
         <div id="faq-mount-point"></div>
+
+        <h2 id="conclusion" class="text-2xl md:text-3xl font-extrabold text-[#111] mt-12 mb-6 flex items-center gap-3"><span class="flex items-center justify-center w-10 h-10 rounded-xl bg-[#ee0000]/10 text-[#ee0000] text-lg shrink-0">11</span>Conclusion</h2>
+        <p class="text-[17px] leading-[1.8] text-slate-600 mb-6 font-medium">Plan space, direction, ventilation and drainage first, then choose the roofing and layout. KPN Roofing Sheds builds customised agricultural sheds. <a href="/services/agriculture-animal-husbandry-sheds/cow-dairy-farm-shed/" class="text-[#062088] font-bold underline hover:text-[#ee0000] transition-colors">Explore our dairy farm shed solutions</a> or <a href="/contact/" class="text-[#062088] font-bold underline hover:text-[#ee0000] transition-colors">contact us</a>.</p>
       `,
       faqs: [
         {
@@ -381,6 +414,157 @@ export default async function BlogDetailsPage({
       author: "KPN Roofing Sheds",
       created_at: "2026-12-11T00:00:00.000Z",
       read_time: "6 min read",
+      category: "Guides",
+    };
+  } else if (slug === "poultry-farm-shed-design") {
+    post = {
+      title: "Poultry Farm Shed Design: Types, Space Requirements & Construction Guide",
+      content: `
+        <h2 id="introduction" class="text-2xl md:text-3xl font-extrabold text-[#111] mt-12 mb-6 flex items-center gap-3"><span class="flex items-center justify-center w-10 h-10 rounded-xl bg-[#ee0000]/10 text-[#ee0000] text-lg shrink-0">1</span>Introduction</h2>
+        <p class="text-[17px] leading-[1.8] text-slate-600 mb-4 font-medium">The best poultry farm shed design depends on your bird type, flock size, climate and land. In warm regions of India, an open-sided shed with its long side running east to west is a common choice. Under the deep litter system, allow about 1 sq.ft per broiler and 1.5 to 2 sq.ft per layer.</p>
+        <p class="text-[17px] leading-[1.8] text-slate-600 mb-6 font-medium">This poultry shed construction guide explains shed types, space, direction, roofing and flooring, so you can plan before you build.</p>
+
+        <h2 id="what-is-a-poultry-farm-shed" class="text-2xl md:text-3xl font-extrabold text-[#111] mt-12 mb-6 flex items-center gap-3"><span class="flex items-center justify-center w-10 h-10 rounded-xl bg-[#ee0000]/10 text-[#ee0000] text-lg shrink-0">2</span>What Is a Poultry Farm Shed?</h2>
+        <p class="text-[17px] leading-[1.8] text-slate-600 mb-6 font-medium">A poultry farm shed, also called a chicken farm shed, is a structure that protects birds from sun, rain and predators, with space for feeding, drinking and resting. A good one also has steady airflow, dry flooring and easy access for cleaning.</p>
+
+        <h2 id="why-is-proper-poultry-shed-design-important" class="text-2xl md:text-3xl font-extrabold text-[#111] mt-12 mb-6 flex items-center gap-3"><span class="flex items-center justify-center w-10 h-10 rounded-xl bg-[#ee0000]/10 text-[#ee0000] text-lg shrink-0">3</span>Why Is Proper Poultry Shed Design Important?</h2>
+        <img src="/images/blog/why-proper-poultry-shed-design-important.jpg" alt="KPN Roofing Shed – Modern poultry farm shed design featuring proper ventilation, spacious interiors, steel roofing structure, feeding systems, and healthy poultry management." class="w-full max-w-[850px] h-auto object-cover rounded-[2rem] shadow-[0_20px_50px_rgba(0,0,0,0.08)] my-8" />
+        <ul class="space-y-4 mb-8 bg-[#f8f9fc] p-8 rounded-2xl border border-slate-100">
+          <li class="flex items-start gap-3"><span class="text-[#ee0000] mt-1 font-bold">✓</span><span class="text-[17px] leading-[1.7] text-slate-700 font-medium"><strong>Weather protection:</strong> Shields birds from heat, rain and strong wind.</span></li>
+          <li class="flex items-start gap-3"><span class="text-[#ee0000] mt-1 font-bold">✓</span><span class="text-[17px] leading-[1.7] text-slate-700 font-medium"><strong>Ventilation:</strong> Removes excess heat, moisture and ammonia.</span></li>
+          <li class="flex items-start gap-3"><span class="text-[#ee0000] mt-1 font-bold">✓</span><span class="text-[17px] leading-[1.7] text-slate-700 font-medium"><strong>Hygiene:</strong> Helps keep litter dry and cleaning easier.</span></li>
+          <li class="flex items-start gap-3"><span class="text-[#ee0000] mt-1 font-bold">✓</span><span class="text-[17px] leading-[1.7] text-slate-700 font-medium"><strong>Safety:</strong> Keeps out predators and stray animals.</span></li>
+          <li class="flex items-start gap-3"><span class="text-[#ee0000] mt-1 font-bold">✓</span><span class="text-[17px] leading-[1.7] text-slate-700 font-medium"><strong>Management:</strong> Simplifies feeding, watering and egg collection.</span></li>
+        </ul>
+
+        <h2 id="types-of-poultry-farm-shed-designs" class="text-2xl md:text-3xl font-extrabold text-[#111] mt-12 mb-6 flex items-center gap-3"><span class="flex items-center justify-center w-10 h-10 rounded-xl bg-[#ee0000]/10 text-[#ee0000] text-lg shrink-0">4</span>What Are the Types of Poultry Farm Shed Designs?</h2>
+        <div class="overflow-x-auto my-8 rounded-2xl border border-slate-200 shadow-sm">
+          <table class="w-full text-left border-collapse bg-white text-[15px]">
+            <thead>
+              <tr class="bg-[#062088] text-white">
+                <th class="py-4 px-5 font-bold">Shed Type</th>
+                <th class="py-4 px-5 font-bold">Best For</th>
+                <th class="py-4 px-5 font-bold">Advantage</th>
+                <th class="py-4 px-5 font-bold">Limitation</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-slate-100 text-slate-700 font-medium">
+              <tr class="hover:bg-slate-50"><td class="py-3.5 px-5 font-bold text-[#111]">Open-sided</td><td class="py-3.5 px-5">Warm climates</td><td class="py-3.5 px-5">Natural airflow, lower cost</td><td class="py-3.5 px-5">Depends on outside weather</td></tr>
+              <tr class="hover:bg-slate-50"><td class="py-3.5 px-5 font-bold text-[#111]">Deep litter</td><td class="py-3.5 px-5">Broilers and small layer farms</td><td class="py-3.5 px-5">Simple to set up</td><td class="py-3.5 px-5">Litter must be kept dry</td></tr>
+              <tr class="hover:bg-slate-50"><td class="py-3.5 px-5 font-bold text-[#111]">Cage system</td><td class="py-3.5 px-5">Layer farms</td><td class="py-3.5 px-5">More birds in less area</td><td class="py-3.5 px-5">Higher initial cost</td></tr>
+              <tr class="hover:bg-slate-50"><td class="py-3.5 px-5 font-bold text-[#111]">Slatted floor</td><td class="py-3.5 px-5">Better droppings separation</td><td class="py-3.5 px-5">Birds stay away from waste</td><td class="py-3.5 px-5">Costlier than a solid floor</td></tr>
+              <tr class="hover:bg-slate-50"><td class="py-3.5 px-5 font-bold text-[#111]">Environment controlled (EC)</td><td class="py-3.5 px-5">Large commercial farms</td><td class="py-3.5 px-5">Controlled temperature and airflow</td><td class="py-3.5 px-5">Needs power and higher investment</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h2 id="how-much-space-does-each-bird-need" class="text-2xl md:text-3xl font-extrabold text-[#111] mt-12 mb-6 flex items-center gap-3"><span class="flex items-center justify-center w-10 h-10 rounded-xl bg-[#ee0000]/10 text-[#ee0000] text-lg shrink-0">5</span>How Much Space Does Each Bird Need?</h2>
+        <div class="overflow-x-auto my-6 rounded-2xl border border-slate-200 shadow-sm max-w-[560px]">
+          <table class="w-full text-left border-collapse bg-white text-[15px]">
+            <thead>
+              <tr class="bg-[#062088] text-white">
+                <th class="py-4 px-5 font-bold">Bird Type (Deep Litter)</th>
+                <th class="py-4 px-5 font-bold">Floor Space per Bird</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-slate-100 text-slate-700 font-medium">
+              <tr class="hover:bg-slate-50"><td class="py-3.5 px-5 font-bold text-[#111]">Chick (0–8 weeks)</td><td class="py-3.5 px-5">0.6 sq.ft</td></tr>
+              <tr class="hover:bg-slate-50"><td class="py-3.5 px-5 font-bold text-[#111]">Grower (9–18 weeks)</td><td class="py-3.5 px-5">1.25 sq.ft</td></tr>
+              <tr class="hover:bg-slate-50"><td class="py-3.5 px-5 font-bold text-[#111]">Layer (above 18 weeks)</td><td class="py-3.5 px-5">1.5 to 2 sq.ft</td></tr>
+              <tr class="hover:bg-slate-50"><td class="py-3.5 px-5 font-bold text-[#111]">Broiler</td><td class="py-3.5 px-5">About 1 sq.ft</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="text-[17px] leading-[1.8] text-slate-600 mb-6 font-medium">These are general figures. A broiler shed design mainly plans for airflow and dry litter, while a layer poultry shed also needs space for egg collection. Add extra room for storage, egg handling and movement. Cage systems must follow the current space rules.</p>
+
+        <h2 id="which-direction-should-a-poultry-shed-face" class="text-2xl md:text-3xl font-extrabold text-[#111] mt-12 mb-6 flex items-center gap-3"><span class="flex items-center justify-center w-10 h-10 rounded-xl bg-[#ee0000]/10 text-[#ee0000] text-lg shrink-0">6</span>Which Direction Should a Poultry Shed Face?</h2>
+        <img src="/images/blog/which-direction-poultry-shed-face.jpg" alt="KPN Roofing Shed featuring a modern poultry farm shed with an east-west directional compass, illustrating the recommended shed orientation for better sunlight management, ventilation, and poultry farming efficiency." class="w-full max-w-[850px] h-auto object-cover rounded-[2rem] shadow-[0_20px_50px_rgba(0,0,0,0.08)] my-8" />
+        <p class="text-[17px] leading-[1.8] text-slate-600 mb-6 font-medium">Keep the long side of the shed east to west. This reduces direct sunlight inside. Also check local wind direction so that fresh air can cross the shed.</p>
+
+        <h2 id="what-should-you-check-before-construction" class="text-2xl md:text-3xl font-extrabold text-[#111] mt-12 mb-6 flex items-center gap-3"><span class="flex items-center justify-center w-10 h-10 rounded-xl bg-[#ee0000]/10 text-[#ee0000] text-lg shrink-0">7</span>What Should You Check Before Construction?</h2>
+        <ol class="space-y-4 mb-8 bg-[#f8f9fc] p-8 rounded-2xl border border-slate-100 list-none">
+          <li class="flex items-start gap-3"><span class="flex items-center justify-center w-7 h-7 rounded-full bg-[#062088] text-white text-sm font-bold shrink-0 mt-0.5">1</span><span class="text-[17px] leading-[1.7] text-slate-700 font-medium"><strong>Location:</strong> Choose raised, well-drained land with water, electricity and road access.</span></li>
+          <li class="flex items-start gap-3"><span class="flex items-center justify-center w-7 h-7 rounded-full bg-[#062088] text-white text-sm font-bold shrink-0 mt-0.5">2</span><span class="text-[17px] leading-[1.7] text-slate-700 font-medium"><strong>Width:</strong> Keep open-sided sheds within about 25 ft. Wider sheds need ridge ventilation.</span></li>
+          <li class="flex items-start gap-3"><span class="flex items-center justify-center w-7 h-7 rounded-full bg-[#062088] text-white text-sm font-bold shrink-0 mt-0.5">3</span><span class="text-[17px] leading-[1.7] text-slate-700 font-medium"><strong>Height:</strong> Around 8 to 10 ft from the floor to the roof line suits most open sheds.</span></li>
+          <li class="flex items-start gap-3"><span class="flex items-center justify-center w-7 h-7 rounded-full bg-[#062088] text-white text-sm font-bold shrink-0 mt-0.5">4</span><span class="text-[17px] leading-[1.7] text-slate-700 font-medium"><strong>Side walls:</strong> Keep them low, about 1 to 1.5 ft, with strong wire mesh above.</span></li>
+          <li class="flex items-start gap-3"><span class="flex items-center justify-center w-7 h-7 rounded-full bg-[#062088] text-white text-sm font-bold shrink-0 mt-0.5">5</span><span class="text-[17px] leading-[1.7] text-slate-700 font-medium"><strong>Flooring:</strong> Use a firm, moisture-resistant floor that is easy to clean.</span></li>
+          <li class="flex items-start gap-3"><span class="flex items-center justify-center w-7 h-7 rounded-full bg-[#062088] text-white text-sm font-bold shrink-0 mt-0.5">6</span><span class="text-[17px] leading-[1.7] text-slate-700 font-medium"><strong>Biosecurity:</strong> Control visitor entry and keep brooding birds separate from older birds.</span></li>
+        </ol>
+
+        <h2 id="which-roofing-is-suitable-for-a-poultry-shed" class="text-2xl md:text-3xl font-extrabold text-[#111] mt-12 mb-6 flex items-center gap-3"><span class="flex items-center justify-center w-10 h-10 rounded-xl bg-[#ee0000]/10 text-[#ee0000] text-lg shrink-0">8</span>Which Roofing Is Suitable for a Poultry Shed?</h2>
+        <div class="overflow-x-auto my-8 rounded-2xl border border-slate-200 shadow-sm">
+          <table class="w-full text-left border-collapse bg-white text-[15px]">
+            <thead>
+              <tr class="bg-[#062088] text-white">
+                <th class="py-4 px-5 font-bold">Roofing</th>
+                <th class="py-4 px-5 font-bold">Strength</th>
+                <th class="py-4 px-5 font-bold">Consider</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-slate-100 text-slate-700 font-medium">
+              <tr class="hover:bg-slate-50"><td class="py-3.5 px-5 font-bold text-[#111]">Metal sheets</td><td class="py-3.5 px-5">Durable, suits large spans</td><td class="py-3.5 px-5">Can heat up without enough height or insulation</td></tr>
+              <tr class="hover:bg-slate-50"><td class="py-3.5 px-5 font-bold text-[#111]">Insulated sheets</td><td class="py-3.5 px-5">Reduces heat transfer</td><td class="py-3.5 px-5">Higher cost</td></tr>
+              <tr class="hover:bg-slate-50"><td class="py-3.5 px-5 font-bold text-[#111]">Tiles or thatch</td><td class="py-3.5 px-5">Locally available</td><td class="py-3.5 px-5">More maintenance</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="text-[17px] leading-[1.8] text-slate-600 mb-6 font-medium">Good poultry farm roofing also needs a wide overhang to keep rain out of the open sides.</p>
+
+        <h2 id="what-mistakes-should-you-avoid" class="text-2xl md:text-3xl font-extrabold text-[#111] mt-12 mb-6 flex items-center gap-3"><span class="flex items-center justify-center w-10 h-10 rounded-xl bg-[#ee0000]/10 text-[#ee0000] text-lg shrink-0">9</span>What Mistakes Should You Avoid?</h2>
+        <img src="/images/blog/poultry-farm-mistakes-to-avoid.jpg" alt="KPN Roofing Shed – Common poultry farm construction mistakes to avoid, featuring a modern poultry shed, warning checklist, proper shed planning, and poultry management considerations." class="w-full max-w-[850px] h-auto object-cover rounded-[2rem] shadow-[0_20px_50px_rgba(0,0,0,0.08)] my-8" />
+        <ul class="space-y-4 mb-8 bg-[#f8f9fc] p-8 rounded-2xl border border-slate-100">
+          <li class="flex items-start gap-3"><span class="text-[#ee0000] mt-1 font-bold">✕</span><span class="text-[17px] leading-[1.7] text-slate-700 font-medium">Overcrowding the birds</span></li>
+          <li class="flex items-start gap-3"><span class="text-[#ee0000] mt-1 font-bold">✕</span><span class="text-[17px] leading-[1.7] text-slate-700 font-medium">Building the shed too wide for natural airflow</span></li>
+          <li class="flex items-start gap-3"><span class="text-[#ee0000] mt-1 font-bold">✕</span><span class="text-[17px] leading-[1.7] text-slate-700 font-medium">Wet litter and water leakage</span></li>
+          <li class="flex items-start gap-3"><span class="text-[#ee0000] mt-1 font-bold">✕</span><span class="text-[17px] leading-[1.7] text-slate-700 font-medium">Gaps that let in predators or rodents</span></li>
+          <li class="flex items-start gap-3"><span class="text-[#ee0000] mt-1 font-bold">✕</span><span class="text-[17px] leading-[1.7] text-slate-700 font-medium">Leaving no room for expansion</span></li>
+        </ul>
+
+        <h2 id="faqs" class="text-2xl md:text-3xl font-extrabold text-[#111] mt-12 mb-6 flex items-center gap-3"><span class="flex items-center justify-center w-10 h-10 rounded-xl bg-[#ee0000]/10 text-[#ee0000] text-lg shrink-0">10</span>Frequently Asked Questions</h2>
+        <div id="faq-mount-point"></div>
+
+        <h2 id="conclusion" class="text-2xl md:text-3xl font-extrabold text-[#111] mt-12 mb-6 flex items-center gap-3"><span class="flex items-center justify-center w-10 h-10 rounded-xl bg-[#ee0000]/10 text-[#ee0000] text-lg shrink-0">11</span>Conclusion</h2>
+        <p class="text-[17px] leading-[1.8] text-slate-600 mb-6 font-medium">Plan bird type, space, direction and ventilation first, then choose the roofing and layout. KPN Roofing Sheds builds <a href="/services/agriculture-animal-husbandry-sheds/" class="text-[#062088] font-bold underline hover:text-[#ee0000] transition-colors">customised agricultural sheds</a>. <a href="/services/agriculture-animal-husbandry-sheds/poultry-farm-shed/" class="text-[#062088] font-bold underline hover:text-[#ee0000] transition-colors">Explore our poultry farm shed solutions</a> or <a href="/contact/" class="text-[#062088] font-bold underline hover:text-[#ee0000] transition-colors">call us</a> on <a href="tel:+919788770786" class="text-[#062088] font-bold underline hover:text-[#ee0000] transition-colors">+91 97887 70786</a> for a site-based quotation.</p>
+      `,
+      faqs: [
+        {
+          question: "What is the best design for a poultry farm shed?",
+          answer: "An open-sided shed is a common choice in warm regions. The right design depends on bird type, flock size, climate and budget.",
+        },
+        {
+          question: "How much space does a chicken need?",
+          answer: "Under deep litter, about 1 sq.ft per broiler and 1.5 to 2 sq.ft per layer.",
+        },
+        {
+          question: "Which direction is best for a poultry shed?",
+          answer: "The long side should generally run east to west.",
+        },
+        {
+          question: "How wide should a poultry shed be?",
+          answer: "An open-sided shed is usually kept within about 25 ft for good cross-ventilation.",
+        },
+        {
+          question: "What decides the cost of a poultry shed per sq.ft?",
+          answer: "Shed size, steel structure, roofing material, flooring and location affect the cost. Ask for a site-based quotation.",
+        },
+        {
+          question: "What flooring is suitable for a poultry shed?",
+          answer: "A firm, dry, moisture-resistant floor works for deep litter. Slatted flooring is another option.",
+        },
+        {
+          question: "Can a poultry farm shed be customised?",
+          answer: "Yes. Size, roofing, layout, ventilation and flooring can be planned around your farm.",
+        },
+        {
+          question: "What is the difference between a broiler shed and a layer shed?",
+          answer: "Broiler sheds are planned for birds raised for meat. Layer sheds need more space per bird and arrangements for egg collection.",
+        },
+      ],
+      image: "/images/blog/poultry-farm-shed-design-guide.jpg",
+      imageAlt: "Poultry farm shed design by KPN Roofing Shed featuring a modern steel structure, proper ventilation, spacious layout, and poultry farming facilities.",
+      author: "KPN Roofing Sheds",
+      created_at: "2026-12-22T00:00:00.000Z",
+      read_time: "7 min read",
       category: "Guides",
     };
   } else {

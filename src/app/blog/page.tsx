@@ -15,6 +15,17 @@ export const metadata: Metadata = {
 export default function BlogArchivePage() {
   const posts = [
     {
+      slug: "poultry-farm-shed-design",
+      title: "Poultry Farm Shed Design: Types, Space Requirements & Construction Guide",
+      image: "/images/blog/poultry-farm-shed-design-guide.jpg",
+      imageAlt: "Poultry farm shed design by KPN Roofing Shed featuring a modern steel structure, proper ventilation, spacious layout, and poultry farming facilities.",
+      category: "Guides",
+      created_at: "2026-12-22T00:00:00.000Z",
+      read_time: "7 min read",
+      content: "Explore poultry farm shed design types, space per bird, direction, roofing and ventilation tips to plan a clean, airy chicken shed.",
+      author: "KPN Roofing Sheds"
+    },
+    {
       slug: "cow-farm-shed-design",
       title: "Cow Farm Shed Design: Types, Space Requirements & Construction Guide",
       image: "/images/blog/cow-farm-shed-design-guide.jpg",
