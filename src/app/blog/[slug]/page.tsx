@@ -266,6 +266,117 @@ export default async function BlogDetailsPage({
       created_at: "2026-12-10T00:00:00.000Z",
       read_time: "6 min read",
       category: "Guides",
+      schema: {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "Article",
+            "@id": "https://kpnroofingsheds.com/blog/goat-farm-shed-design/#article",
+            "headline": "Goat Farm Shed Design: Types, Cost & Construction Guide",
+            "description": "Learn about goat farm shed design, different shed types, space requirements, roofing, flooring, construction considerations and cost per square foot in India.",
+            "image": {
+              "@type": "ImageObject",
+              "url": "https://kpnroofingsheds.com/images/blog/goat-farm-shed-design-guide.jpg"
+            },
+            "author": {
+              "@type": "Organization",
+              "name": "KPN Roofing Sheds",
+              "url": "https://kpnroofingsheds.com/"
+            },
+            "publisher": {
+              "@type": "Organization",
+              "name": "KPN Roofing Sheds",
+              "url": "https://kpnroofingsheds.com/"
+            },
+            "datePublished": "2026-12-10",
+            "dateModified": "2026-12-10",
+            "mainEntityOfPage": {
+              "@type": "WebPage",
+              "@id": "https://kpnroofingsheds.com/blog/goat-farm-shed-design/"
+            },
+            "articleSection": "Agriculture & Animal Husbandry",
+            "keywords": [
+              "Goat Farm Shed Design",
+              "Goat Shed Construction",
+              "Goat Farm Shed Cost",
+              "Elevated Goat Shed",
+              "Goat Shed Roofing",
+              "Goat Shed Flooring",
+              "Goat Farming in India"
+            ]
+          },
+          {
+            "@type": "BreadcrumbList",
+            "@id": "https://kpnroofingsheds.com/blog/goat-farm-shed-design/#breadcrumb",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Home",
+                "item": "https://kpnroofingsheds.com/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Blog",
+                "item": "https://kpnroofingsheds.com/blog/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 3,
+                "name": "Goat Farm Shed Design",
+                "item": "https://kpnroofingsheds.com/blog/goat-farm-shed-design/"
+              }
+            ]
+          },
+          {
+            "@type": "FAQPage",
+            "@id": "https://kpnroofingsheds.com/blog/goat-farm-shed-design/#faq",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "What is the best goat farm shed design?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "It depends on climate and budget. An elevated shed with a gable roof is a popular choice in rainy or humid areas."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "How much does a goat farm shed cost per sq.ft?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "At KPN, the cost is ₹599 for Basic, ₹699 for MS and ₹799 for Premium per sq.ft."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "How much space does one goat need?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "As a general guide, an adult goat needs about 10 sq.ft of covered space, a kid 4 sq.ft and a buck 20 sq.ft."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Which roofing is suitable for a goat shed?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Metal roofing sheets are commonly used because they are durable. Plan insulation or extra roof height in hot regions."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Can a goat farm shed be customised?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Yes. Size, layout, roofing and flooring can be planned around your land and herd."
+                }
+              }
+            ]
+          }
+        ]
+      },
     };
   } else if (slug === "cow-farm-shed-design") {
     post = {
@@ -415,6 +526,141 @@ export default async function BlogDetailsPage({
       created_at: "2026-12-11T00:00:00.000Z",
       read_time: "6 min read",
       category: "Guides",
+      schema: {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "Article",
+            "@id": "https://kpnroofingsheds.com/blog/cow-farm-shed-design/#article",
+            "headline": "Cow Farm Shed Design: Types, Space Requirements & Construction Guide",
+            "description": "Learn about cow farm shed design, different shed types, space requirements, ventilation, roofing, flooring and important construction considerations.",
+            "image": {
+              "@type": "ImageObject",
+              "url": "https://kpnroofingsheds.com/images/blog/cow-farm-shed-design-guide.jpg"
+            },
+            "author": {
+              "@type": "Organization",
+              "name": "KPN Roofing Sheds",
+              "url": "https://kpnroofingsheds.com/"
+            },
+            "publisher": {
+              "@type": "Organization",
+              "name": "KPN Roofing Sheds",
+              "url": "https://kpnroofingsheds.com/"
+            },
+            "datePublished": "2026-12-11",
+            "dateModified": "2026-12-11",
+            "mainEntityOfPage": {
+              "@type": "WebPage",
+              "@id": "https://kpnroofingsheds.com/blog/cow-farm-shed-design/"
+            },
+            "articleSection": "Agriculture & Animal Husbandry",
+            "keywords": [
+              "Cow Farm Shed Design",
+              "Dairy Farm Shed Design",
+              "Cow Shed Construction",
+              "Cattle Shed Design",
+              "Dairy Farm Construction",
+              "Cow Shed Roofing",
+              "Animal Husbandry Shed"
+            ]
+          },
+          {
+            "@type": "BreadcrumbList",
+            "@id": "https://kpnroofingsheds.com/blog/cow-farm-shed-design/#breadcrumb",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Home",
+                "item": "https://kpnroofingsheds.com/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Blog",
+                "item": "https://kpnroofingsheds.com/blog/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 3,
+                "name": "Cow Farm Shed Design",
+                "item": "https://kpnroofingsheds.com/blog/cow-farm-shed-design/"
+              }
+            ]
+          },
+          {
+            "@type": "FAQPage",
+            "@id": "https://kpnroofingsheds.com/blog/cow-farm-shed-design/#faq",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "What is the best design for a cow farm shed?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "An open-sided loose housing shed is a common choice in warm regions. The right design depends on climate, herd size and land."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "How much space does an adult cow need?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "About 3.5 sq.m (38 sq.ft) covered and 7 sq.m (75 sq.ft) open in a loose housing system."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Which direction is best for a cow shed?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "The long side should generally run east to west. Coastal and desert sites should consider wind direction."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "What decides the cost of a cow shed per sq.ft?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Shed size, steel structure, roofing material, flooring and location affect the cost. Ask for a site-based quotation."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "What flooring is suitable for a cow shed?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Durable, non-slip flooring with a proper slope, such as rough-finished concrete."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Can a cow farm shed be customised?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Yes. Size, roofing, layout, feeding areas and drainage can be planned around your farm."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "What is the ideal height of a cow shed?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "The suitable shed height depends on the local climate, roofing material and ventilation requirements. It should allow adequate airflow and comfortable movement."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "How much feeding space does an adult cow need?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "TNAU recommends approximately 60–75 cm of manger space per adult cattle."
+                }
+              }
+            ]
+          }
+        ]
+      },
     };
   } else if (slug === "poultry-farm-shed-design") {
     post = {
@@ -566,6 +812,140 @@ export default async function BlogDetailsPage({
       created_at: "2026-12-22T00:00:00.000Z",
       read_time: "7 min read",
       category: "Guides",
+      schema: {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "Article",
+            "@id": "https://kpnroofingsheds.com/blog/poultry-farm-shed-design/#article",
+            "headline": "Poultry Farm Shed Design: Types, Space Requirements & Construction Guide",
+            "description": "Learn about poultry farm shed design, different shed types, space requirements, ventilation, roofing materials and important construction considerations.",
+            "image": {
+              "@type": "ImageObject",
+              "url": "https://kpnroofingsheds.com/images/blog/poultry-farm-shed-design-guide.jpg"
+            },
+            "author": {
+              "@type": "Organization",
+              "name": "KPN Roofing Sheds",
+              "url": "https://kpnroofingsheds.com/"
+            },
+            "publisher": {
+              "@type": "Organization",
+              "name": "KPN Roofing Sheds",
+              "url": "https://kpnroofingsheds.com/"
+            },
+            "datePublished": "2026-12-22",
+            "dateModified": "2026-12-22",
+            "mainEntityOfPage": {
+              "@type": "WebPage",
+              "@id": "https://kpnroofingsheds.com/blog/poultry-farm-shed-design/"
+            },
+            "articleSection": "Agriculture & Animal Husbandry",
+            "keywords": [
+              "Poultry Farm Shed Design",
+              "Poultry Shed Construction",
+              "Chicken Farm Shed",
+              "Broiler Shed Design",
+              "Layer Poultry Shed",
+              "Poultry Farm Roofing"
+            ]
+          },
+          {
+            "@type": "BreadcrumbList",
+            "@id": "https://kpnroofingsheds.com/blog/poultry-farm-shed-design/#breadcrumb",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Home",
+                "item": "https://kpnroofingsheds.com/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Blog",
+                "item": "https://kpnroofingsheds.com/blog/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 3,
+                "name": "Poultry Farm Shed Design",
+                "item": "https://kpnroofingsheds.com/blog/poultry-farm-shed-design/"
+              }
+            ]
+          },
+          {
+            "@type": "FAQPage",
+            "@id": "https://kpnroofingsheds.com/blog/poultry-farm-shed-design/#faq",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "What is the best design for a poultry farm shed?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "An open-sided shed is a common choice in warm regions. The right design depends on bird type, flock size, climate and budget."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "How much space does a chicken need?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Under deep litter, about 1 sq.ft per broiler and 1.5 to 2 sq.ft per layer."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Which direction is best for a poultry shed?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "The long side should generally run east to west."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "How wide should a poultry shed be?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "An open-sided shed is usually kept within about 25 ft for good cross-ventilation."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "What decides the cost of a poultry shed per sq.ft?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Shed size, steel structure, roofing material, flooring and location affect the cost. A site-based quotation is recommended."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "What flooring is suitable for a poultry shed?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "A firm, dry, moisture-resistant floor works for deep litter. Slatted flooring is another option."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Can a poultry farm shed be customised?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Yes. Size, roofing, layout, ventilation and flooring can be planned around your farm."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "What is the difference between a broiler shed and a layer shed?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Broiler sheds are planned for birds raised for meat. Layer sheds need more space per bird and arrangements for egg collection."
+                }
+              }
+            ]
+          }
+        ]
+      },
     };
   } else {
     // Fallback placeholder for any other slug
@@ -581,30 +961,32 @@ export default async function BlogDetailsPage({
     };
   }
 
+  const jsonLd = post.schema || {
+    "@context": "https://schema.org",
+    "@type": "BlogPosting",
+    "headline": post.title,
+    "image": "https://kpnroofingsheds.com" + post.image,
+    "author": {
+      "@type": "Organization",
+      "name": post.author
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "KPN Roofing Shed",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://kpnroofingsheds.com/images/logo.webp"
+      }
+    },
+    "datePublished": post.created_at
+  };
+
   return (
     <div className="min-h-screen bg-[#f8f9fa] text-[#111] selection:bg-[#ffcc00] selection:text-[#111] flex flex-col font-sans">
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{
-          __html: JSON.stringify({
-            "@context": "https://schema.org",
-            "@type": "BlogPosting",
-            "headline": post.title,
-            "image": "https://kpnroofingsheds.com" + post.image,
-            "author": {
-              "@type": "Organization",
-              "name": post.author
-            },
-            "publisher": {
-              "@type": "Organization",
-              "name": "KPN Roofing Shed",
-              "logo": {
-                "@type": "ImageObject",
-                "url": "https://kpnroofingsheds.com/images/logo.webp"
-              }
-            },
-            "datePublished": post.created_at
-          })
+          __html: JSON.stringify(jsonLd)
         }}
       />
       <main className="flex-grow pb-20">
